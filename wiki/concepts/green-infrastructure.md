@@ -8,6 +8,8 @@ aliases: [GI, Green and Blue Infrastructure]
 
 Green Infrastructure (GI) is a network of multi-functional green and blue spaces and features — both urban and rural — that delivers benefits for people, nature, and climate simultaneously.
 
+Green infrastructure is a planning and design concept, not a statutory designation. Its weight in a decision depends on the development plan, evidence base, relevant policy and the role of the asset or network.
+
 ## What Counts as Green Infrastructure?
 
 GI includes a wide range of features:

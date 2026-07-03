@@ -28,11 +28,11 @@ The licence must be obtained **before works begin** — it is not retrospective.
 
 ## The Three-Part Test
 
-Natural England can only issue an EPS licence if all three conditions are satisfied. This test derives from Article 16 of the EU Habitats Directive, retained in domestic law:
+Where a European protected species licence is required, the licensing body must be satisfied that the relevant statutory tests are met. These include no satisfactory alternative, a statutory licensing purpose, and no detriment to the maintenance of the population at favourable conservation status. The precise test must be taken from the operative Regulations and licence type.
 
 1. **No satisfactory alternative** — there must be no other reasonable way to achieve the development objective that would cause less harm to the species
-2. **Overriding public interest** — the development must serve an imperative reason of overriding public interest (IROPI), or fall within one of the other specified purposes listed in the Regulations (e.g. public health and safety, research, education, or conservation)
-3. **Favourable conservation status** — the licence must not adversely affect the favourable conservation status of the species at a population level
+2. **A statutory licensing purpose** — the licence must be for a purpose specified in the Regulations. For development this is commonly an imperative reason of overriding public interest (IROPI), but the precise purpose depends on the licence type and is not a universal "overriding public interest" formula
+3. **Favourable conservation status** — the action authorised must not be detrimental to the maintenance of the population of the species at a favourable conservation status in its natural range
 
 If any condition cannot be met, the licence cannot be issued — and planning permission should not be granted.
 

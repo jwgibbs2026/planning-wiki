@@ -33,11 +33,11 @@ When commenting, refer to:
 
 ## Ecology Surveys
 
-Developers must carry out ecological surveys to support their applications, but LPAs don't always know when to require them. If you know of wildlife on or near a proposed site, report sightings to the Gloucestershire Centre for Environmental Records as evidence.
+Applications should contain sufficient information to enable the authority to assess likely environmental effects. Where protected species may be affected, further survey work is needed where the available evidence is insufficient; the scope and timing are proportionate and site-specific. LPAs do not always know when to require survey work. If you know of wildlife on or near a proposed site, report sightings to the Gloucestershire Centre for Environmental Records as evidence.
 
 ## Biodiversity Requirements
 
-All developments in England are now required to deliver a minimum **10% Biodiversity Net Gain** under the Environment Act 2021. Larger developments may be required to achieve more, particularly where Local Plan policies set higher standards.
+Most qualifying developments in England must deliver at least a **10% Biodiversity Net Gain** under the Environment Act 2021, subject to exemptions and transitional arrangements. Larger developments may be required to achieve more, particularly where Local Plan policies set higher standards.
 
 ## Related
 [[Planning System Overview]] · [[Local Planning Authority]] · [[NPPF]] · [[Biodiversity Net Gain]] · [[Protected Species]] · [[Tips for Responding to Planning Applications]] · [[Gloucestershire Centre for Environmental Records]] · [[Getting Involved in Planning]]

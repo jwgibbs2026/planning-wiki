@@ -13,6 +13,8 @@ sources: ["Cotswolds National Landscape Management Plan 2025-2030.pdf"]
 
 The Protected Landscapes Targets and Outcomes Framework (PLTOF) is a national monitoring and accountability framework for England's protected landscapes — National Parks and Areas of Outstanding Natural Beauty (AONBs/National Landscapes). It was developed by Defra and had its first data release in 2024.
 
+The Protected Landscapes Targets and Outcomes Framework sets government ambitions and measures for protected landscapes. It does not replace statutory planning policy, the development plan or site-specific legal duties.
+
 ---
 
 ## Purpose

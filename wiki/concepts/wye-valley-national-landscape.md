@@ -8,6 +8,8 @@ aliases: [Wye Valley AONB, Wye Valley National Landscape, WVNL]
 
 The Wye Valley National Landscape (formerly the Wye Valley Area of Outstanding Natural Beauty) is the designated protected landscape covering the western edge of Gloucestershire and the Wye Valley corridor. It was designated in 1971 and is one of England and Wales's most biodiverse and visually distinctive landscapes.
 
+Use the statutory duty and the current management plan, but separate the designation's landscape purpose from the legal protection of any SAC, SSSI, Scheduled Monument or other site within it.
+
 ## Designation and Geography
 
 - **Designated**: 1971

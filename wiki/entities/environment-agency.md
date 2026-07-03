@@ -7,7 +7,7 @@ sources: []
 
 # Environment Agency
 
-The Environment Agency (EA) is the executive non-departmental public body, sponsored by [[Defra]], responsible for protecting and improving the environment in England — with a particular remit over water, flooding, and pollution. In the planning system the EA is a statutory consultee on development affecting flood risk, water quality, and watercourses.
+The Environment Agency (EA) is the executive non-departmental public body, sponsored by [[Defra]], responsible for protecting and improving the environment in England — with a particular remit over water, flooding, and pollution. The Environment Agency is a statutory consultee for specified categories of development and provides advice on flooding, water environment and pollution. Consultation requirements depend on the proposal, location, flood risk and statutory procedure.
 
 The EA's planning roles include advising local planning authorities on [[Flood Risk Assessment|flood risk assessments]] and the Sequential and Exception Tests, regulating discharges to controlled waters, managing main rivers and flood defences, and providing the evidence base (flood zones, water body status) that underpins [[Flooding and Natural Flood Management]] and [[SuDS]] requirements. It also works alongside [[Natural England]] on [[Nutrient Neutrality]] and the protection of designated water-dependent sites such as the [[Severn Estuary]].
 

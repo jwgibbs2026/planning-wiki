@@ -19,6 +19,8 @@ The Cotswolds Nature Recovery Plan (CNRP) is a guidance document adopted by the 
 
 The CNRP is adopted as CNL Board guidance. It is not a statutory document in its own right, but it informs the statutory CNL Management Plan and has been used to influence all six Local Nature Recovery Strategies coincident with the CNL.
 
+The Cotswolds Nature Recovery Plan is strategic evidence and guidance. It may inform policy and decisions, but it does not automatically create a statutory irreplaceable-habitat category or a development exclusion zone.
+
 ---
 
 ## Highest priority habitats

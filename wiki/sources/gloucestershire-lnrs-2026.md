@@ -9,7 +9,7 @@ sources: [Gloucestershire Local Nature Recovery Strategy 2026.md, Gloucestershir
 
 **Source type**: Statutory strategy
 **URL**: https://www.gloucestershire.gov.uk/media/x4wf133n/gloucestershire-local-nature-recover-strategy-23-02-2026.pdf
-**Published**: 23 February 2026
+**Published**: 13 February 2026
 **Legislation**: Environment Act 2021
 
 ## Summary

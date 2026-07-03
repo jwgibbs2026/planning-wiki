@@ -9,6 +9,8 @@ aliases: [OEP, Environmental Watchdog]
 
 The Office for Environmental Protection (OEP) is an independent watchdog established by the Environment Act 2021 to hold the government and public bodies in England to account for meeting environmental laws and commitments.
 
+The OEP can receive complaints and investigate suspected serious failures by relevant public authorities to comply with environmental law. It does not re-determine an individual planning application as a planning appeal.
+
 ## Background
 
 Before Brexit, the European Commission and European Court of Justice provided external oversight of how EU environmental law was implemented in the UK. The OEP was created to fill this role domestically following the UK's departure from the EU.

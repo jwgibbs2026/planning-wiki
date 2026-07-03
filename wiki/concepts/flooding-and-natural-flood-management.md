@@ -35,7 +35,7 @@ The Gloucestershire LNRS (2026) identifies river re-naturalisation and floodplai
 
 ## Sustainable Urban Drainage (SuDS)
 
-[[SuDS]] manage surface water runoff from buildings and hard surfaces using natural drainage principles. National Standards (2025) require all new developments to use SuDS, following a runoff destination hierarchy and meeting standards for biodiversity (including contributing to Biodiversity Net Gain).
+[[SuDS]] manage surface water runoff from buildings and hard surfaces using natural drainage principles. The 2025 national SuDS standards are non-statutory. The NPPF nevertheless requires applications which could affect drainage to incorporate sustainable drainage systems unless there is clear evidence that this would be inappropriate. Where used, SuDS should follow a runoff destination hierarchy and meet standards for biodiversity (including contributing to Biodiversity Net Gain). Local drainage guidance and flood-risk evidence remain relevant.
 
 Biodiverse SuDS are specifically advocated in the Gloucestershire LNRS as a mechanism for biodiversity connectivity in urban areas.
 
@@ -44,7 +44,7 @@ Biodiverse SuDS are specifically advocated in the Gloucestershire LNRS as a mech
 ### National Policy
 
 - [[NPPF]]: Requires development to demonstrate flood risk is acceptable; directs development away from highest flood risk areas (Flood Zones 2 and 3); requires SuDS on major developments
-- National SuDS Standards: Statutory requirements for all new development drainage
+- National SuDS Standards (2025): non-statutory standards; the NPPF requires major development to incorporate SuDS unless there is clear evidence that this would be inappropriate
 
 ### Flood Risk Assessments
 

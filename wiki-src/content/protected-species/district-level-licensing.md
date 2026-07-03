@@ -12,6 +12,8 @@ sources: ["Natural England - Great Crested Newts Planning Guidance.md"]
 
 District Level Licensing (DLL) is an alternative to traditional site-by-site [[EPS Mitigation Licence|EPS mitigation licensing]] for great crested newts (GCN). Instead of requiring each developer to design and deliver on-site mitigation, DLL operates at a population scale — developers pay into a scheme that creates and enhances GCN habitat in strategically targeted locations across a district or county.
 
+District Level Licensing is an alternative licensing route for great crested newts available only in areas where the relevant scheme operates and where the development is eligible. It does not remove the need for adequate evidence at the planning stage or displace other ecological considerations.
+
 ---
 
 ## How DLL Works

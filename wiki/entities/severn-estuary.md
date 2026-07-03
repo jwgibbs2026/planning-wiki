@@ -8,6 +8,8 @@ aliases: [Severn Estuary SAC, Severn Estuary SPA, Severn Estuary Ramsar]
 
 The Severn Estuary is one of the most important estuarine environments in Europe and carries multiple international wildlife designations. It forms the southern and western boundary of Gloucestershire and is a key driver of planning constraints across the county — particularly through [[nutrient-neutrality|nutrient neutrality]] and [[habitats-regulations-assessment|Habitats Regulations Assessment]] requirements.
 
+List the SAC, SPA, Ramsar and SSSI components separately and identify their relevant qualifying or notified features from official sources. A proposal should be assessed against the correct designation and pathway; do not use a generic estuary species list as the HRA test.
+
 ## Designations
 
 | Designation | Status | Key qualifying features |

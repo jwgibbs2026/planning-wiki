@@ -12,6 +12,8 @@ sources: ["Natural England - Otters Planning Guidance.md", "Natural England - Ha
 
 The **National Biodiversity Network (NBN) Atlas** is the UK's primary national repository for biodiversity and species occurrence data. It aggregates records from hundreds of recording organisations, wildlife trusts, government bodies, and citizen science projects into a single, publicly searchable database, making them freely accessible online.
 
+NBN Atlas data are useful for context and records searches, subject to data licences, sensitivity restrictions and coverage limitations. They should be used with the local records centre and field evidence where appropriate; absence of a record is not evidence of absence.
+
 **Website**: https://nbnatlas.org
 
 ---

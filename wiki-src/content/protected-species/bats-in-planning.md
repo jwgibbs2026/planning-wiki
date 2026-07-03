@@ -14,6 +14,8 @@ Bats are the most commonly encountered [[European Protected Species]] in English
 
 This page explains what those obligations are, when surveys are needed, what mitigation is required, and how the licensing system works — in plain English, for communities, parish councils, and developers alike.
 
+All bat species are European protected species. Further survey work is likely where a proposal could affect suitable roosting, foraging or commuting habitat and existing evidence is insufficient. The scope must be proportionate; a nearby record or building age alone does not create an automatic survey requirement.
+
 ---
 
 ## Why Bats Matter in Planning

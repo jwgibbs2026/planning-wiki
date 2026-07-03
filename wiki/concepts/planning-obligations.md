@@ -47,7 +47,7 @@ S106 is a key mechanism for securing:
 | Any development where impacts arise | Most developments ≥100 sq m or new dwellings |
 | Nature mitigation, affordable housing | General infrastructure (roads, schools, green space) |
 
-Both can be pooled for the same piece of infrastructure, documented in annual Infrastructure Funding Statements.
+Both can be pooled for the same piece of infrastructure, documented in annual Infrastructure Funding Statements. A planning obligation may be used only where it is necessary to make the development acceptable in planning terms, directly related to the development, and fairly and reasonably related in scale and kind. It can operate alongside CIL where the statutory tests are met.
 
 ## Future Changes
 

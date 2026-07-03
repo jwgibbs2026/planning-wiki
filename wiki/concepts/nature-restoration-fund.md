@@ -9,6 +9,8 @@ sources: [Nature Restoration Fund — Implementation Plan.md]
 
 The Nature Restoration Fund (NRF) is a new mechanism created by the Planning and Infrastructure Act 2025 that allows developers to meet environmental obligations through a strategic pooled fund, rather than site-by-site mitigation.
 
+The Planning and Infrastructure Act 2025 creates an Environmental Delivery Plan framework. Do not assert that an EDP exists, applies or displaces a particular assessment unless the operative EDP, statutory coverage and relevant environmental feature have been checked.
+
 ## The Problem It Solves
 
 Environmental assessment requirements — particularly for protected species licences and nutrient neutrality — can block or significantly delay planning permissions. Site-specific mitigation is often inefficient: small-scale ecological measures on individual sites deliver less than strategic, landscape-scale conservation.

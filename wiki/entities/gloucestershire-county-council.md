@@ -38,7 +38,7 @@ The six district councils (Cotswolds District Council, Stroud District Council, 
 
 ## Local Nature Recovery Strategy
 
-Gloucestershire County Council is the responsible authority for preparing the **Gloucestershire Local Nature Recovery Strategy (LNRS)** — one of six LNRSs coincident with the [[Cotswolds National Landscape]]. The LNRS is expected to be compatible with the CNL Management Plan and the [[Cotswolds Nature Recovery Plan]].
+Gloucestershire County Council is the responsible authority for preparing the **Gloucestershire Local Nature Recovery Strategy (LNRS)** — one of six LNRSs coincident with the [[Cotswolds National Landscape]]. The LNRS is expected to be compatible with the CNL Management Plan and the [[Cotswolds Nature Recovery Plan]]. The Gloucestershire LNRS was published on 13 February 2026. The LNRS and related maps should be linked to the County Council's current publication and described as a strategic evidence and biodiversity-duty document, not as an automatic planning designation.
 
 ---
 

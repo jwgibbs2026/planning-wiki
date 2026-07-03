@@ -7,61 +7,25 @@ aliases: [LWS, Wildlife Sites, County Wildlife Sites]
 
 # Local Wildlife Sites
 
-Local Wildlife Sites (LWS) — also called County Wildlife Sites in some areas — are non-statutory designations identifying the most important wildlife sites outside the national SSSI network. In Gloucestershire, these are managed and recorded by the Gloucestershire Centre for Environmental Records.
+## Status
 
-## What Makes a Local Wildlife Site?
+Local Wildlife Sites are non-statutory sites selected through locally agreed criteria and processes. They are not the same as Sites of Special Scientific Interest and are not protected through the SSSI consent regime. Gloucestershire Wildlife Trust currently states that the county has approximately 850 Local Wildlife Sites.
 
-LWS are identified using locally agreed criteria based on ecological value. They may include:
-- Ancient woodlands below the SSSI threshold
-- Traditional orchards
-- Unimproved grasslands
-- Wetlands, ponds, and watercourses
-- Brownfield sites with notable wildlife value
-- Calcareous grasslands
+## Planning relevance
 
-LWS are not as legally protected as [[SSSI|SSSIs]], but they are recognised in planning policy through the [[NPPF]] and Local Plans.
+Local Wildlife Sites can be material to planning decisions and are commonly protected through development-plan policy. The NPPF requires planning policies and decisions to contribute to and enhance the natural and local environment and, in plan-making, to identify, map and safeguard components of local wildlife-rich habitats and ecological networks, including the hierarchy of designated sites. The weight given to a Local Wildlife Site depends on the development plan, the quality and function of the site, the proposal’s impacts and the available evidence.
 
-## Planning Protection
+## Evidence and mitigation
 
-The [[NPPF]] states that plans and decisions should protect and recover Local Wildlife Sites "from impacts that would significantly harm the features for which they are of recognised importance." This means that damaging a LWS requires strong justification and mitigation.
+A proposal affecting a Local Wildlife Site should be supported by proportionate, current ecological evidence. The mitigation hierarchy should be applied: avoid harm first, then mitigate, and compensate only where appropriate. BNG does not automatically make loss of a Local Wildlife Site acceptable.
 
-Local Plans typically include policies protecting LWS and requiring surveys where development may affect them.
+## Editorial rule
 
-## Finding LWS
+Do not say that a Local Wildlife Site is protected by a universal statutory “biodiversity duty” that prevents development. Instead, identify the applicable local-plan policy and the site-specific ecological evidence.
 
-Local Wildlife Sites are mapped in each district's LPA planning portal and through the Gloucestershire Centre for Environmental Records. You can request LWS data from GCER to support planning responses or NDP evidence bases.
+## Numerical reporting rule
 
-## Selection Criteria (National PPG)
-
-The national Planning Practice Guidance sets criteria for designating LWS:
-- **Size**: Larger sites support viable populations; smaller sites valuable where greenspace is limited
-- **Diversity**: Reflects local wildlife and habitat character
-- **Naturalness**: Supports natural features and processes
-- **Rarity**: Locally exceptional habitats or species
-- **Fragility**: Sensitive to climate change or human pressure
-- **Connectivity**: Contributes to functional ecological networks
-- **Educational value**: Opportunities for learning and engagement
-
-## LPA Duties
-
-LPAs have a statutory duty to:
-- Identify and **map** LWSs in development plans
-- Include **protective policies** against harm or loss
-- **Enhance** sites and connections to wider ecological networks
-- Establish **partnerships** with landowners and representative bodies
-
-## Link to LNRS
-
-LPAs must "have regard to" the Local Nature Recovery Strategy when making planning decisions. Local Wildlife Sites commonly coincide with LNRS priority opportunity areas, and BNG off-site units should target these locations where possible.
-
-## The Difference from SSSIs
-
-| Feature | SSSI | Local Wildlife Site |
-|---------|------|---------------------|
-| Legal status | Statutory — legal protection | Non-statutory — policy protection only |
-| Designated by | Natural England | Local partnership (GCER in Gloucestershire) |
-| Damage | Criminal offence | Material consideration in planning |
-| Number in Gloucestershire | ~350 | ~1,800+ |
+For local factual context, use “approximately 850 Local Wildlife Sites in Gloucestershire” with a live GWT source and a last-checked date. The Gloucestershire LNRS published in February 2026 reports 123 SSSIs; older source sets report 121. The discrepancy is likely to reflect source date and counting basis. An SSSI total should therefore be source-qualified, or omitted from a Local Wildlife Sites page where it is not needed.
 
 ## Related
 [[SSSI]] · [[Nature Recovery Network]] · [[Local Nature Recovery Strategy]] · [[Gloucestershire Centre for Environmental Records]] · [[NPPF]] · [[Local Plan]] · [[Biodiversity Net Gain]] · [[Species of Principal Importance]] · [[Planning Application]] · [[Tips for Responding to Planning Applications]]

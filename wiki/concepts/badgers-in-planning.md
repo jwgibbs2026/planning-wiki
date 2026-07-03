@@ -12,6 +12,8 @@ sources: ["Natural England - Badgers Planning Guidance.md"]
 
 Badgers are a protected species in England and must be considered in the planning process wherever development may affect them or their setts. This page covers the legal framework, survey triggers, impact assessment, mitigation hierarchy, and licensing requirements.
 
+Badgers and their setts are protected under the Protection of Badgers Act 1992. The need for survey and mitigation is evidence-led. Sett locations are sensitive ecological information and should be handled carefully, but confidentiality is not a universal statutory requirement.
+
 ---
 
 ## Legal status
@@ -51,7 +53,7 @@ Ecologists carrying out surveys must demonstrate competence, typically through [
 
 ### Survey confidentiality
 
-Unlike surveys for bats, great crested newts, or otters, **badger survey results must be kept confidential** and not made publicly available. This is because badgers face a significant persecution risk, and publicising sett locations could facilitate illegal interference. This is a species-specific procedural requirement that planners and ecologists must observe.
+Badgers face a significant persecution risk, so sett locations are sensitive ecological information and should be handled carefully — for example, by redacting precise sett locations from publicly available documents. This is good practice rather than a universal statutory requirement, and the approach should be agreed with the local planning authority on a case-by-case basis.
 
 ---
 

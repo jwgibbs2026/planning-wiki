@@ -9,6 +9,8 @@ aliases: [GWT]
 
 Gloucestershire Wildlife Trust (GWT) is the county's leading nature conservation charity. GWT's mission is to preserve, enhance and connect wildlife within Gloucestershire.
 
+Gloucestershire Wildlife Trust is a non-statutory organisation. Its advice, records and representations may be material evidence, but it is not the decision-maker or statutory licensing authority.
+
 ## What GWT Does
 
 - Manages nature reserves across Gloucestershire

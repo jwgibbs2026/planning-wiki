@@ -8,6 +8,8 @@ aliases: [Local Plans, Development Plan]
 
 A Local Plan is a statutory planning document produced by a Local Planning Authority (LPA). It sets out the spatial strategy for an area — where development will go, what land will be protected, and what standards developments must meet.
 
+> State the plan's name, adoption date, policies map and live examination/review status with a "checked on" date. An emerging plan may be a material consideration, but its weight depends on the stage of preparation, unresolved objections and consistency with national policy.
+
 ## What It Contains
 
 A Local Plan typically includes:

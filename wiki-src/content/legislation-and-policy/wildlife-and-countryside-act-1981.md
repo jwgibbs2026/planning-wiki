@@ -10,66 +10,25 @@ sources: ["Natural England - Wild Birds Planning Guidance.md", "GWT Neighbourhoo
 
 # Wildlife and Countryside Act 1981
 
-The Wildlife and Countryside Act 1981 (WCA 1981) is the primary wildlife protection legislation in Great Britain. It provides legal protection for wild birds, animals, and plants, and underpins much of the protected species framework in the planning system.
+## What the Act does
 
----
+The Wildlife and Countryside Act 1981 is a principal source of legal protection for wild birds, specified animals and plants, and Sites of Special Scientific Interest in Great Britain. It operates alongside other legislation, including the Conservation of Habitats and Species Regulations 2017, the Protection of Badgers Act 1992 and the Natural Environment and Rural Communities Act 2006.
 
-## Key provisions relevant to planning
+## Wild birds
 
-### Part I — Protection of birds
-All wild birds, their nests, and eggs are protected under Part I of WCA 1981. It is an offence to:
-- Kill, injure, or take any wild bird
-- Damage or destroy a nest in use or being built
-- Take or destroy the egg of any wild bird
-- Possess a wild bird, its eggs, or parts
-- Disturb a Schedule 1 bird at or near an active nest, or disturb dependent young
+Section 1 makes it an offence, subject to statutory exceptions, intentionally to kill, injure or take a wild bird; intentionally to take, damage or destroy the nest of a wild bird while that nest is in use or being built; or intentionally to take or destroy an egg of a wild bird. There is no fixed legal “nesting season”. Birds may nest at different times of year, so the relevant question is whether an active nest or nest-building activity would be affected when works are proposed.
 
-**Schedule 1** lists species receiving enhanced disturbance protection. Surveys for Schedule 1 species require a licensed ecologist.
+## Schedule 1 birds
 
-**No development licence exists for wild birds.** Natural England cannot issue licences permitting construction harm to birds. See [[Wild Birds in Planning]].
+Species listed in Schedule 1 receive additional protection. It is an offence intentionally or recklessly to disturb a Schedule 1 bird while it is building a nest, or while it is in, on or near a nest containing eggs or young, or intentionally or recklessly to disturb dependent young. A survey of a Schedule 1 species does not automatically require a licence; a licence is needed where the survey method would otherwise risk committing an offence.
 
-### Part I — Schedule 5 (protected animals)
-Schedule 5 lists animals (other than birds) that receive protection against killing, injuring, taking, and possession. Key planning-relevant Schedule 5 species include:
-- **Water voles** — see [[Water Voles in Planning]]
-- Great crested newts (also EPS under Habitats Regulations)
-- Dormice (also EPS)
-- White-clawed crayfish
+## Other protected animals and plants
 
-### Part I — Schedule 8 (protected plants)
-Schedule 8 lists plant species protected against picking, uprooting, and destruction. Less commonly triggered in planning than animal protections.
+Schedule 5 and Schedule 8 protections vary by species and by the entry in the Schedule. The existence of suitable habitat or a biological record does not itself create a universal statutory survey requirement. It may, however, mean that the authority needs proportionate ecological information before determining the application.
 
-### Part II — SSSIs
-WCA 1981 Part II established the framework for Sites of Special Scientific Interest ([[SSSI]]). The CROW Act 2000 subsequently strengthened SSSI protections.
+## Planning relevance
 
----
-
-## Relationship to other legislation
-
-| Legislation | Relationship |
-|---|---|
-| Conservation of Habitats and Species Regulations 2017 | Implements EU Habitats Directive; creates EPS framework overlapping with WCA 1981 for some species (GCN, bats, otters also on Schedule 5) |
-| [[Protection of Badgers Act 1992]] | Dedicated badger legislation; badgers are not protected under WCA 1981 Schedule 5 |
-| Natural Environment and Rural Communities Act 2006 | Creates S41 Species of Principal Importance list; overlaps with WCA 1981 Schedule 1 birds and Schedule 5 animals |
-| CROW Act 2000 | Strengthened SSSI protections under WCA 1981 Part II |
-| Environment Act 2021 | Introduced mandatory BNG; strengthened biodiversity duty |
-
----
-
-## Practical significance in planning
-
-WCA 1981 is relevant to virtually every development site in England. Key practical implications:
-1. **Wild birds** — nesting season avoidance (March–August) applies to all sites with vegetation, buildings, or trees
-2. **Schedule 1 birds** — specialist surveys required; licensed ecologist needed
-3. **Water voles** — habitat-based survey triggers; Class Licence CL31 available for small impacts
-4. **Schedule 5 animals** — presence triggers survey and mitigation requirements
-
----
-
-## Gloucestershire context
-
-WCA 1981 protections are engaged across Gloucestershire's diverse habitats. The county's agricultural landscape, woodland, wetlands, and urban areas all support species protected under the Act. Key local triggers include barn owl surveys for rural conversions, water vole surveys along Severn tributaries, and Schedule 1 bird surveys in the Forest of Dean and Cotswold escarpment.
-
----
+Planning permission does not remove the need to comply with wildlife legislation. An authority should have sufficient information to assess likely impacts, secure avoidance and mitigation where needed, and consider whether any necessary licence is likely to be obtainable. Natural England’s standing advice is the starting point for the evidence and decision-making process.
 
 ## Related
 - [[Protected Species]]

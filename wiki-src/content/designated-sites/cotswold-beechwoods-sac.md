@@ -8,13 +8,21 @@ sources: []
 
 # Cotswold Beechwoods SAC
 
-The Cotswold Beechwoods Special Area of Conservation (SAC) is an internationally designated site on the Cotswold escarpment south-east of Cheltenham, centred on the beech woodlands and limestone grassland around Cranham, Buckholt, and the Cotswold Beechwoods National Nature Reserve. It is designated for its Asperulo-Fagetum beech forests on calcareous soils and its populations of [[Bats in Planning|bats]] (including greater and lesser horseshoe bats).
+## Designation
 
-As a SAC it is protected under the [[Conservation of Habitats and Species Regulations 2017]], so development with the potential to affect it — including development some distance away that affects bat foraging and commuting routes, air quality, or recreational pressure — can trigger a [[Habitats Regulations Assessment]]. The site is one of the key drivers of the precautionary bat-survey and [[Dark Corridors|dark-corridor]] requirements applied to development on the escarpment.
+Cotswold Beechwoods is a Special Area of Conservation, site code UK0013658. The primary Annex I habitat for which the SAC was selected is Asperulo-Fagetum beech forests. Semi-natural dry grasslands and scrubland facies on calcareous substrates (Festuco-Brometalia), including important orchid sites, are also a qualifying habitat feature. Bats are not qualifying features of this SAC.
 
-## Gloucestershire Context
+## Planning relevance
 
-The Cotswold Beechwoods SAC sits within the [[Cotswolds National Landscape]] and is a recurring consideration for development around Cheltenham, Stroud, and the escarpment villages. Its horseshoe bat populations made it central to the environmental assessment of the [[Green Bridges|A417 Missing Link]] scheme. It is listed in [[Gloucestershire Internationally Designated Sites]].
+The competent authority must consider whether a plan or project not directly connected with or necessary to the conservation management of the SAC is likely to have a significant effect on its qualifying features, alone or in combination. This assessment must be made in view of the SAC’s conservation objectives.
+
+## Likely pathways
+
+Potential pathways can include recreational pressure, air quality, hydrological effects, construction effects, changes to access and other impacts, depending on the location and proposal. The presence of a proposal within a particular buffer is not itself a legal test. Any locally adopted mitigation approach must be accurately described, dated and linked to the authority’s current evidence and decision framework.
+
+## Editorial rule
+
+Keep “qualifying features” separate from “wider ecological interest”. Do not describe a protected species as a SAC qualifying feature unless it appears in the current official citation or Standard Data Form.
 
 ## Related
 [[Gloucestershire Internationally Designated Sites]] · [[Habitats Regulations Assessment]] · [[Bats in Planning]] · [[Cotswolds National Landscape]] · [[SSSI]] · [[Ancient Woodland in Planning]] · [[Green Bridges]] · [[Dark Corridors]]

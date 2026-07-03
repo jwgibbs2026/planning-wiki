@@ -12,6 +12,8 @@ sources: ["Natural England - Otters Planning Guidance.md"]
 
 Otters are one of the most legally protected mammals in England and one of the three species most commonly encountered in planning decisions involving [[European Protected Species]] (EPS). Any development near watercourses, rivers, streams, lakes, or marshland must consider whether otters are present and whether the proposal could harm them or their habitats.
 
+Otter is a European protected species. Development near a watercourse does not automatically require an otter survey, but survey evidence is likely where suitable habitat, resting places or functional connectivity may be affected and the risk cannot otherwise be assessed.
+
 ---
 
 ## Legal Status

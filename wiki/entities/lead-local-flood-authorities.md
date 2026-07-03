@@ -11,45 +11,25 @@ sources: ["National Standards for Sustainable Drainage Systems (SuDS).md"]
 
 # Lead Local Flood Authorities (LLFAs)
 
-Lead Local Flood Authorities (LLFAs) are upper-tier or unitary local authorities responsible for managing local flood risk in England. They play a specific and important role in the planning system, particularly in relation to [[SuDS|Sustainable Drainage Systems (SuDS)]].
+## What a Lead Local Flood Authority is
 
----
+A Lead Local Flood Authority (LLFA) is the upper-tier local authority responsible for managing local flood risk: risk from surface runoff, groundwater and ordinary watercourses. In Gloucestershire, Gloucestershire County Council is the LLFA. Its wider functions arise principally under the Flood and Water Management Act 2010 and related legislation; they include preparing a local flood-risk management strategy, investigating significant flooding where appropriate, maintaining a register of relevant flood-risk assets and exercising consenting functions for certain works affecting ordinary watercourses.
 
-## Role and Responsibilities
+## Role in planning applications
 
-LLFAs are responsible for:
+For major development with surface-water drainage, the local planning authority must consult the LLFA. The LLFA provides technical advice on surface-water flood risk, drainage and sustainable drainage systems. Its advice is an important planning consultation response, but it does not determine the planning application: the local planning authority remains the decision-maker.
 
-- **Managing local flood risk** from surface water, groundwater, and ordinary watercourses
-- **Producing Local Flood Risk Management Strategies** — documents setting out how local flood risk will be managed across the authority area
-- **Producing Strategic Flood Risk Assessments** — planning documents used by Local Planning Authorities to inform development decisions
-- **Providing flood risk and drainage information** to developers and LPAs for planning applications
-- **Engaging with developers** on drainage design, particularly for developments that may affect local flood risk
+## What the LLFA does not do
 
-Under the national standards for [[SuDS]], developers must engage with LLFAs at an early stage to obtain flood risk and drainage information relevant to their site. This engagement helps identify local strategies, constraints, and requirements that must be reflected in drainage design.
+Do not state that the LLFA prepares the Strategic Flood Risk Assessment for every local plan. A Strategic Flood Risk Assessment is evidence prepared for plan-making by or for the local planning authority, informed by the Environment Agency, LLFA and other evidence providers as appropriate. Do not state that district councils are SuDS Approving Bodies. The Schedule 3 SuDS Approval Body regime has not been commenced in England as at 2 July 2026.
 
----
+## SuDS and design evidence
 
-## Relationship to LPAs and SuDS
+National policy requires proposals that could affect drainage to incorporate sustainable drainage systems unless there is clear evidence that this would be inappropriate. For major development, the NPPF expects SuDS to take account of LLFA advice, have appropriate operational standards and have maintenance arrangements for the lifetime of the development. The published 2025 National Standards for SuDS are non-statutory and do not themselves create a separate approval regime.
 
-Local Planning Authorities act as SuDS Approving Bodies — they assess whether drainage designs comply with the national standards. LLFAs are a distinct body that provides the flood risk and drainage context within which LPAs make those assessments.
+## Editorial rule
 
-In some areas, the LPA and LLFA are the same organisation (unitary authorities). In two-tier areas (like Gloucestershire), they are separate: the district council is the LPA, while the county council is the LLFA.
-
----
-
-## Gloucestershire Context
-
-**[[Gloucestershire County Council]]** is the Lead Local Flood Authority for Gloucestershire. It is responsible for:
-
-- The Gloucestershire Local Flood Risk Management Strategy
-- Strategic Flood Risk Assessments used by the six Gloucestershire district LPAs
-- Providing drainage and flood risk information to developers across the county
-
-Gloucestershire has significant flood risk, particularly in the Severn Vale, around Gloucester and Tewkesbury, and in the lower Avon and Severn catchments. Developers in these areas must engage with Gloucestershire County Council as LLFA at an early stage in the planning process.
-
-The six Gloucestershire district councils — Cheltenham Borough Council, Gloucester City Council, Stroud District Council, Forest of Dean District Council, Tewkesbury Borough Council, and Cotswolds District Council — act as SuDS Approving Bodies in their respective areas, but rely on the county council's flood risk information and strategies.
-
----
+Do not turn early engagement with the LLFA, a particular drainage detail or a pre-application request into a universal legal duty. State the statutory consultation requirement for major development accurately, then identify any additional local validation, pre-application or technical requirements by reference to the relevant council.
 
 ## Related
 

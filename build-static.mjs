@@ -23,6 +23,27 @@ async function copy(src, dest) {
   await fs.cp(src, dest, { recursive: true });
 }
 
+// Keep tag archive pages (/wiki/tags/...) reachable by URL, but exclude them
+// from user-facing search. A tag archive is a metadata index, not a guidance
+// article, and without this the tag pages dominate the search index (they make
+// up over half of its entries). The graph and Explorer already exclude the
+// `tags/` prefix via quartz.config.yaml, so this brings search into line.
+async function stripTagArchivesFromSearch(wikiDir) {
+  const idxPath = path.join(wikiDir, "static", "contentIndex.json");
+  const raw = await fs.readFile(idxPath, "utf8").catch(() => null);
+  if (!raw) return; // no index emitted — nothing to do
+  const idx = JSON.parse(raw);
+  let removed = 0;
+  for (const slug of Object.keys(idx)) {
+    if (slug === "tags" || slug.startsWith("tags/")) {
+      delete idx[slug];
+      removed++;
+    }
+  }
+  await fs.writeFile(idxPath, JSON.stringify(idx));
+  console.log(`Excluded ${removed} tag-archive entries from the wiki search index`);
+}
+
 async function injectNav(dir) {
   const entries = await fs.readdir(dir, { withFileTypes: true });
   for (const e of entries) {
@@ -68,6 +89,7 @@ async function main() {
   }
   await copy(WIKI_PUBLIC, path.join(DIST, "wiki"));
   await injectNav(path.join(DIST, "wiki"));
+  await stripTagArchivesFromSearch(path.join(DIST, "wiki"));
 
   console.log("Static site assembled in ./dist");
 }

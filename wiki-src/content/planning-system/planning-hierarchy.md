@@ -56,6 +56,8 @@ Plans at each level must be consistent with the tier above:
 - NDPs must conform to the Local Plan and NPPF
 - Planning applications are assessed against all applicable plans
 
+The development plan has statutory priority in decision-making under section 38(6). National policy, supplementary planning documents, evidence studies and consultee advice have different legal status and weight; they should not all be described as being on the same rung of a hierarchy.
+
 This means that getting good nature policies into the NPPF, Local Plans, and NDPs creates a cascading benefit right down to individual decisions.
 
 ## Related

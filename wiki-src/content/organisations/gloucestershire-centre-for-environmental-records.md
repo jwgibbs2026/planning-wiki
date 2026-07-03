@@ -12,6 +12,8 @@ sources: ["Natural England - Otters Planning Guidance.md", "GWT Neighbourhood Na
 
 The **Gloucestershire Centre for Environmental Records** (GCER) is the county-level Local Environmental Records Centre (LERC) for Gloucestershire. It collects, manages, and provides access to biodiversity and environmental data for the county, serving local planning authorities (LPAs), developers, ecologists, conservation organisations, and the public.
 
+A records search provides evidence of recorded species and habitats. It does not prove presence, absence, population size or current site use, and it does not replace proportionate field survey where survey is required.
+
 ---
 
 ## Role in Planning

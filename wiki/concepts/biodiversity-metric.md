@@ -8,6 +8,8 @@ aliases: [BNG Metric, Biodiversity Metric, DEFRA Metric, Statutory Biodiversity 
 
 The Biodiversity Metric (officially the Statutory Biodiversity Metric) is the calculation tool used to measure Biodiversity Net Gain for planning purposes in England. It was developed by Natural England and Defra and is the mandatory method for calculating BNG on all applicable developments.
 
+Use the current statutory biodiversity metric where mandatory BNG applies. The Small Sites Metric is available only where its eligibility conditions are met. Condition assessment is habitat-specific and must follow the metric guidance; habitats are not limited to a universal poor/moderate/good scale.
+
 ## What It Measures
 
 The metric converts habitats into **biodiversity units** — a standardised score that reflects:

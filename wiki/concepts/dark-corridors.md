@@ -12,6 +12,8 @@ sources: ["Natural England - Bats Planning Guidance.md"]
 
 Dark corridors are unlit or low-light landscape features — hedgerows, tree lines, watercourses, woodland edges — that allow bats and other light-sensitive wildlife to move through the landscape between roosts and foraging areas. They are a key mitigation and Green Infrastructure feature in planning for bat-friendly development.
 
+A dark corridor is a design and mitigation approach, not a statutory designation. Lighting controls may be necessary to avoid a protected-species offence, satisfy a licence or deliver planning mitigation, but the appropriate parameters are species- and site-specific.
+
 ---
 
 ## Why Darkness Matters for Bats

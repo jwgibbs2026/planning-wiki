@@ -11,7 +11,9 @@ sources: ["Cotswolds National Landscape Management Plan 2025-2030.pdf"]
 
 # Seek to Further Duty
 
-The "seek to further" duty is a legal obligation on **relevant authorities** to actively seek to further the purposes of protected landscape designation — specifically, the conservation and enhancement of natural beauty. It applies to Areas of Outstanding Natural Beauty (AONBs) and National Parks.
+The "seek to further" duty is a legal obligation on **relevant authorities** to actively seek to further the purposes of protected landscape designation — specifically, the conservation and enhancement of natural beauty. It applies to Areas of Outstanding Natural Beauty (AONBs), now known as National Landscapes, and to National Parks.
+
+Relevant authorities must seek to further the purpose of conserving and enhancing natural beauty when exercising functions in relation to, or so as to affect, land in a National Landscape. Decision records should show that the duty has been taken into account in the circumstances of the case.
 
 ---
 
@@ -23,7 +25,7 @@ The duty **replaces** the previous weaker "duty of regard" (which only required 
 - **Active and pro-active** — not merely passive avoidance of harm
 - **Outcome-focused** — requires positive steps to further the purposes
 - **Applicable inside and outside** the designation boundary
-- **Proportionate** — requires documented evidence of compliance
+- **Proportionate** — decision records should show that the duty has been taken into account in the circumstances of the case
 
 Secondary regulations specifying how relevant authorities must comply are expected during the lifetime of the CNL Management Plan 2025–2030 (i.e., by approximately 2030).
 

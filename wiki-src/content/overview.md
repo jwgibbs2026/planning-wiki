@@ -7,7 +7,9 @@ unlisted: true
 # Overview
 
 *Global summary of the wiki's current state. Auto-updated on every ingest.*
-*Last updated: 2026-06-10*
+*Last updated: 2026-07-03*
+
+*Legal/policy accuracy pass applied 3 July 2026 (national baseline: December 2024 NPPF as amended 7 February 2025). See the log for details.*
 
 ---
 

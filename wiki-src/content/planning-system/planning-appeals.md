@@ -7,7 +7,7 @@ aliases: [Planning Appeal, Appeal Process, Written Representations, Public Inqui
 
 # Planning Appeals
 
-A planning appeal is the formal process by which an applicant who has been refused planning permission (or has had conditions imposed they disagree with) can challenge that decision. Appeals are decided by the Planning Inspectorate on behalf of the Secretary of State, not by the Local Planning Authority.
+A planning appeal is the formal process by which an applicant who has been refused planning permission (or has had conditions imposed they disagree with) can challenge that decision. Appeals are decided by the Planning Inspectorate on behalf of the Secretary of State, not by the Local Planning Authority. A planning appeal challenges the planning merits through the statutory appeal process. A statutory challenge or judicial review is concerned with legal error, procedure or lawfulness and is not a second merits appeal.
 
 ## Who Can Appeal
 

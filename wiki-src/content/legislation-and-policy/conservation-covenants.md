@@ -28,7 +28,7 @@ The covenant typically specifies:
 
 ## Responsible Bodies
 
-A responsible body must be approved by the Secretary of State. They include:
+A conservation covenant must be made with a responsible body. A responsible body is the Secretary of State, a local authority, a designated body or another body authorised under the statutory scheme. Bodies designated for this role include:
 - Natural England
 - National Trust
 - Wildlife trusts (including potentially Gloucestershire Wildlife Trust)

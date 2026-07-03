@@ -12,6 +12,8 @@ sources: ["Natural England - Great Crested Newts Planning Guidance.md"]
 
 Great crested newts (GCN, *Triturus cristatus*) are among the most commonly encountered [[European Protected Species]] in English planning. They hold the highest tier of legal protection and are a mandatory material consideration in planning decisions wherever they may be present.
 
+Great crested newt is a European protected species. Pond distance is an initial risk-screening consideration, not a universal legal survey radius. The need for survey, mitigation or district level licensing depends on habitat, proposal, records, connectivity and the available evidence.
+
 ---
 
 ## Legal Status

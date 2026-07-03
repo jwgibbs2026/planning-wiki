@@ -26,7 +26,7 @@ The NRN is mapped using LNRS evidence bases and existing data on habitats, speci
 
 ## Role in Planning
 
-The NRN is a material consideration in planning decisions. Developments should avoid, mitigate, and compensate for impacts on the NRN. Local Plans and NDPs should include policies that protect and expand the NRN.
+The Nature Recovery Network is a strategic concept and delivery framework, not a statutory site designation. Its planning relevance depends on the evidence, relevant policy and any local strategy that identifies the area. Developments should avoid, mitigate, and compensate for impacts on the NRN. Local Plans and NDPs should include policies that protect and expand the NRN.
 
 Biodiversity Net Gain delivery should be directed towards NRN opportunity areas where possible, guided by the Local Nature Recovery Strategy.
 

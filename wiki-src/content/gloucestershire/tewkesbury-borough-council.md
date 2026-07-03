@@ -22,6 +22,8 @@ Planning applications for Tewkesbury Borough can be searched on the Tewkesbury B
 
 ## Local Plan
 
+> Check the Council's live planning-policy webpage and record the date checked. Distinguish adopted local policy from joint strategic planning work and unadopted evidence.
+
 Tewkesbury is preparing a joint **Strategic and Local Plan** with Cheltenham Borough Council and Gloucester City Council.
 
 ## Neighbourhood Plans

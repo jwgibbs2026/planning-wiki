@@ -6,47 +6,25 @@ aliases: [CIL]
 
 # Community Infrastructure Levy
 
-The Community Infrastructure Levy (CIL) is a charge that local planning authorities can require developers to pay towards the cost of infrastructure needed to support new development.
+## What the levy is
 
-## How It Works
+The Community Infrastructure Levy (CIL) is a charge which a charging authority may impose on development to help fund the infrastructure needed to support development in its area. It is not charged automatically in every district: liability depends on whether a charging schedule is in force, the type and scale of development, the applicable charging rate, and the statutory exemptions and reliefs.
 
-The LPA sets a CIL charging schedule (in £ per square metre of new development). When a CIL-liable development is granted permission, the developer must pay the levy before work begins.
+## When payment is due
 
-The funds are then used by the LPA and local communities to pay for infrastructure such as:
-- Roads and transport improvements
-- Schools and education facilities
-- Green spaces and parks
-- Sports facilities
-- Nature and habitat enhancement
+CIL liability is calculated and administered through the statutory process set out in the Community Infrastructure Levy Regulations 2010. A liable person must follow the required assumption-of-liability, commencement and payment procedures. The payment date is governed by the Regulations and any instalment policy adopted by the charging authority; it is not safe to state that CIL is always payable in full before any work begins.
 
-## The Neighbourhood Portion
+## Neighbourhood funding
 
-Where a Neighbourhood Development Plan is in place, **25% of CIL receipts** from development in that neighbourhood area are passed directly to the parish or town council. Without a made NDP, the neighbourhood proportion is only 15%.
+A “meaningful proportion” of CIL may be applied in the relevant area. In parished areas, the charging authority normally passes the neighbourhood portion to the parish or town council. The standard proportion is 15%, subject to the statutory cap where there is no made neighbourhood development plan, and 25% without that cap where a made neighbourhood development plan is in place. Arrangements differ in unparished areas and should be checked against the charging authority’s published procedures.
 
-This is a significant financial incentive for parishes to produce an NDP. The funds can be used for local projects, including wildlife projects, habitat enhancement, and community green space improvements.
+## CIL and planning obligations
 
-## Section 106 Agreements
+CIL and planning obligations under section 106 of the Town and Country Planning Act 1990 can operate alongside one another. A planning obligation must meet the statutory tests: it must be necessary to make the development acceptable in planning terms, directly related to the development, and fairly and reasonably related in scale and kind. Site-specific mitigation may be secured through a planning obligation where those tests are met. Do not state that CIL can never fund site-specific mitigation, or that a section 106 agreement can always be used in its place.
 
-Alongside CIL, larger or more complex developments may also be subject to **Section 106 (S106) planning obligations** — legal agreements between the developer and the LPA that secure specific infrastructure, affordable housing, or ecological mitigation measures. CIL cannot be used for site-specific mitigation; that remains the role of S106.
+## Reliefs, exemptions and reporting
 
-## Exemptions and Reliefs
-
-Several categories are exempt or eligible for reduced CIL:
-- **Social housing**: full relief
-- **Charitable development**: 100% relief where wholly/mainly charitable
-- **Minor development**: under 100 sq m net floor area (single dwellings of any size are always liable)
-- **Residential extensions/annexes**: owner-occupiers may qualify — must apply before work begins
-- **Self-build**: full exemption if criteria met before commencement
-
-**Important**: Most exemptions require a commencement notice before work starts. Failure to submit incurs a surcharge of 20% of the notional charge (capped at £2,500).
-
-## Annual Infrastructure Funding Statements
-
-From December 2020, LPAs must publish annual Infrastructure Funding Statements showing how CIL and S106 funds will be allocated. These are publicly available documents showing infrastructure priorities and developer contribution spending.
-
-## The Future
-
-The Levelling Up and Regeneration Act 2023 includes provisions for a new "Infrastructure Levy" to eventually replace CIL and S106, though the transition timeline is uncertain.
+Reliefs and exemptions have detailed eligibility and procedural requirements. They are not automatic, and applicants must follow the applicable notice and commencement requirements. Charging authorities must publish an annual Infrastructure Funding Statement, which reports CIL and section 106 information for the preceding financial year. The statement is a record of receipts, allocations and expenditure; it is not a guarantee that a particular project will be funded.
 
 ## Related
 [[Neighbourhood Development Plan]] · [[Local Planning Authority]] · [[Local Plan]] · [[Levelling Up and Regeneration Act 2023]] · [[Biodiversity Net Gain]] · [[Green Infrastructure]]

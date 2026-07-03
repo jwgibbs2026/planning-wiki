@@ -7,69 +7,21 @@ aliases: [Gloucestershire SACs, Gloucestershire SPAs, Gloucestershire Ramsar, In
 
 # Gloucestershire Internationally Designated Sites
 
-Gloucestershire contains or overlaps with a significant number of internationally designated wildlife sites. These carry the highest level of nature protection in the planning system, triggering [[habitats-regulations-assessment|Habitats Regulations Assessment]] for any plan or project that may significantly affect them.
+## Purpose of this page
 
-## Special Areas of Conservation (SACs)
+This page should explain the legal framework for internationally important sites rather than maintain an unsourced or potentially incomplete hand-written list. The authoritative source for current boundaries and designations is Natural England’s Designated Sites System, supplemented by the relevant Standard Data Form, citation, conservation objectives and site-specific advice.
 
-SACs are designated under the Conservation of Habitats and Species Regulations 2017 to protect the most important habitats and species in Europe.
+## Types of site
 
-| SAC | Location | Key qualifying habitats/species |
-|-----|----------|-------------------------------|
-| **Severn Estuary** | Southern/western Gloucestershire border | Estuaries, mudflats, Atlantic salt meadows, Sabellaria reefs, river lamprey, twaite shad |
-| **Wye Valley Woodlands** | West Gloucestershire / Forest of Dean | Beech forests, lime forests of slopes/screes/ravines, yew woods |
-| **Cotswold Beechwoods** | East Gloucestershire / Cotswolds | Most westerly extensive beech forests in UK; floristically rich |
-| **Rodborough Common** | Stroud district | Species-rich dry calcareous grassland; important invertebrate assemblages |
-| **Dixton Wood** | Near Tewkesbury border | Violet click beetle (*Limoniscus violaceus*); ancient wood pasture |
-| **Bredon Hill** | Tewkesbury borough (north) | Lowland calcareous grassland; orchid-rich |
+Special Areas of Conservation (SACs) and Special Protection Areas (SPAs) are habitats sites for the purposes of the Habitats Regulations. Ramsar sites are wetlands of international importance and receive the same protection as habitats sites in national planning policy. A site may also be notified as an SSSI, but the SSSI and international designation have distinct legal bases and can have different notified or qualifying interests.
 
-> Note: verify the complete list against the MAGIC dataset (magic.defra.gov.uk) — additional smaller SACs may exist within Gloucestershire.
+## HRA approach
 
-## Special Protection Areas (SPAs)
+For any plan or project with a potential pathway of effect, identify the correct designation, the relevant qualifying features, conservation objectives, functional land or impact pathway, and potential in-combination effects. HRA must not be triggered by simple distance alone, and it must not be assessed against a generic list of “local wildlife”.
 
-SPAs are designated to protect populations of rare, vulnerable, or migratory bird species.
+## Editorial control
 
-| SPA | Location | Key qualifying bird species |
-|-----|----------|----------------------------|
-| **Severn Estuary** | Southern/western border | Dunlin, redshank, curlew, shelduck, wigeon, Bewick's swan, white-fronted goose |
-| **Walmore Common** | Near Westbury-on-Severn | Overwintering Bewick's swans (significant proportion of UK population) |
-
-## Ramsar Sites
-
-Ramsar sites are internationally important wetlands designated under the Ramsar Convention.
-
-| Ramsar site | Location | Key features |
-|-------------|----------|-------------|
-| **Severn Estuary** | Southern/western border | Internationally important intertidal wetland; unique tidal range; migratory waterbirds |
-
-## Planning Implications
-
-### Habitats Regulations Assessment Triggers
-Any development or plan that *may* significantly affect any of these sites — alone or in combination with others — requires a [[habitats-regulations-assessment|Habitats Regulations Assessment]]. This includes:
-- Development within the catchment that could increase nutrients or sediment
-- Development near woodland SACs that could affect hydrology, air quality, or species connectivity
-- Development on or near limestone grassland SACs (Rodborough, Cotswold Beechwoods, Bredon Hill)
-- Any development affecting migratory bird flight lines or roosting areas near SPAs
-
-### Nutrient Neutrality
-The **Severn Estuary** SAC and Ramsar are the primary drivers of [[nutrient-neutrality|nutrient neutrality]] requirements across Gloucestershire's river catchments. Development draining to the Severn or Avon may require nutrient mitigation.
-
-### In-Combination Effects
-The HRA "in combination" test means that even small developments must be screened if, combined with other recent or planned development, their cumulative effect could significantly affect a designated site.
-
-## National Nature Reserves (NNRs) in Gloucestershire
-
-NNRs are nationally important sites managed primarily for nature conservation.
-
-| NNR | Location | Key habitats |
-|-----|----------|-------------|
-| **Cotswold Commons and Beechwoods** | Central Cotswolds | 7.5 km² — largest nature reserve in the Cotswolds; limestone beechwood |
-| **Highbury Wood** | Wye Valley | Ancient broadleaved woodland on the Wye gorge |
-
-## Where to Find Designated Site Data
-
-- **MAGIC** (magic.defra.gov.uk): authoritative national dataset for all designated sites in England
-- **GCER**: local records including Local Wildlife Sites alongside national designations
-- **Natural England**: consult on all applications affecting SSSIs, SACs, and SPAs
+Each named site entry should include: official site name and code; designation type; source of current boundary data; qualifying features; link to conservation objectives; known planning-relevant pathways; and a “last checked” date. Do not reproduce unsupported claims about zone-of-influence distances, licence requirements or mitigation tariffs.
 
 ## Related
 [[habitats-regulations-assessment]] · [[nutrient-neutrality]] · [[SSSI]] · [[Local Wildlife Sites]] · [[Severn Estuary]] · [[Wye Valley National Landscape]] · [[Cotswolds National Landscape]] · [[Natural England]] · [[Gloucestershire Centre for Environmental Records]] · [[Local Nature Recovery Strategy]] · [[Home]]

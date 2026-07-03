@@ -14,7 +14,7 @@ The system identifies where development is needed and which areas should be prot
 
 ## The National Level
 
-At national level, the **Secretary of State for Housing, Communities and Local Government** sets overall policy direction through the [[NPPF]]. The Planning Inspectorate handles planning appeals, examinations of Local Plans, and Nationally Significant Infrastructure Projects.
+At national level, the **Secretary of State for Housing, Communities and Local Government** sets overall policy direction through the [[NPPF]]. Planning applications must be determined in accordance with the development plan unless material considerations indicate otherwise. The NPPF is an important material consideration and sets national planning policy for England. The Planning Inspectorate handles planning appeals, examinations of Local Plans, and Nationally Significant Infrastructure Projects.
 
 ## The Local Level
 

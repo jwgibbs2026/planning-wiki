@@ -10,6 +10,8 @@ sources: []
 
 Development in areas at risk of flooding requires a **Flood Risk Assessment (FRA)** and — where it involves a vulnerable land use in a flood zone — must pass the **Sequential Test** and possibly the **Exception Test**. These requirements stem from the [[NPPF]] and are among the most significant planning constraints in Gloucestershire, where large areas of the Severn Vale are at flood risk.
 
+The need for a site-specific Flood Risk Assessment and the application of the Sequential Test depend on the flood zone, site size, vulnerability classification, local-plan evidence and other sources of flood risk. Do not state that every Zone 1 proposal is exempt or that every Zone 2/3 proposal automatically fails the test.
+
 ## Flood Zones
 
 The [[Environment Agency]] publishes **Flood Zone Maps** dividing land into:

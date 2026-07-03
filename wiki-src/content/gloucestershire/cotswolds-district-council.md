@@ -24,6 +24,8 @@ Planning applications for the Cotswolds District can be searched on the Cotswold
 
 ## Local Plan
 
+> Check the Council's live planning-policy webpage and record the date checked. Distinguish between adopted policy, evidence documents and the stage of any emerging plan.
+
 Cotswolds District has an adopted Local Plan and is working on an update.
 
 ## Neighbourhood Plans

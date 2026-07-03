@@ -6,47 +6,21 @@ aliases: [Nutrient Neutrality, Nutrient Mitigation, Nitrate Neutrality, Phosphat
 
 # Nutrient Neutrality
 
-Nutrient neutrality is a planning requirement that applies in certain river catchments where new development must demonstrate it will not increase the amount of nutrients (nitrates or phosphates) entering internationally designated water bodies. It arises from [[habitats-regulations-assessment|Habitats Regulations Assessment]] obligations and has blocked thousands of housing developments across England.
+## What nutrient neutrality is
 
-## Why It Exists
+Nutrient neutrality is not a national planning policy that applies to every development. It is a catchment- and proposal-specific approach used where nutrient inputs from a plan or project could lead to likely significant effects on a habitats site and those effects cannot be ruled out through the Habitats Regulations process.
 
-Excess nutrients — primarily nitrates from sewage and agriculture, and phosphates from similar sources — cause **eutrophication** in rivers, lakes, and estuaries. This encourages algal blooms that deprive water of oxygen, killing aquatic life and degrading internationally designated sites (SACs, SPAs, and Ramsar sites).
+## Correct decision-making sequence
 
-Following a 2018 European Court of Justice ruling (the *Dutch N case*), the UK courts confirmed that LPAs cannot approve development that would increase nutrient loads to affected sites without first demonstrating it is genuinely neutral. This applies through the [[habitats-regulations-assessment|Habitats Regulations Assessment]] process.
+The competent authority must identify the relevant habitats site, qualifying features, conservation objectives and pathway of effect. It must then consider whether likely significant effects can be excluded, alone and in combination. A nutrient budget or mitigation proposal may be relevant evidence, but it does not remove the need for the competent authority to complete the statutory assessment.
 
-## How Nutrient Neutrality Works
+## Mitigation and emerging mechanisms
 
-For development in an affected catchment, the developer must show the scheme is **nutrient neutral** — meaning the additional nutrients it generates are fully offset. Steps:
+Mitigation may involve measures that are legally secured, deliverable, appropriately timed and effective for the relevant site and pathway. The Planning and Infrastructure Act 2025 provides for Environmental Delivery Plans, but no page should imply that the Nature Restoration Fund or an EDP universally displaces HRA. Its effect depends on an operative plan and statutory coverage.
 
-1. **Calculate the development's nutrient load** — based on occupancy, sewage treatment standards, and runoff
-2. **Identify mitigation measures** — typically purchasing nutrient credits from:
-   - Wetland or woodland creation that removes nutrients from the catchment
-   - Agricultural land taken out of intensive use
-   - Upgraded wastewater treatment
-3. **Demonstrate equivalence** — the credits must fully offset the calculated load
-4. The LPA cannot grant permission until nutrient neutrality is demonstrated
+## Editorial rule
 
-## Affected Catchments
-
-Nutrient neutrality currently applies in around 74 local authority areas across England, wherever development drains to an affected internationally designated site. In the south-west/Gloucestershire region, the **Severn Estuary SAC/SPA/Ramsar** is the key designated site. Parts of Gloucestershire within the Severn and Avon catchments may be affected.
-
-## The Logjam Problem
-
-Nutrient neutrality has been a significant constraint on housing delivery — Natural England estimates it has affected approximately **16,500 homes per year** nationally. The credits market has been slow to develop and expensive, creating delays for developers and LPAs.
-
-## The Nature Restoration Fund Solution
-
-The Nature Restoration Fund (Planning and Infrastructure Act 2025) directly addresses this. Environmental Delivery Plans (EDPs) for affected nutrient catchments — including the Severn/Avon — will:
-- Pool developer payments into a central fund
-- Natural England will commission large-scale strategic nutrient mitigation (wetland creation, land management change)
-- Participating developers receive exemption from individual nutrient neutrality assessments
-- First EDPs expected Spring–Summer 2026
-
-Natural England's existing Nutrient Mitigation Scheme (which sold individual nutrient credits) will transition into these EDPs.
-
-## Gloucestershire Context
-
-The Severn Estuary is a SAC, SPA, and Ramsar site — qualifying features include estuarine habitats and migratory/overwintering birds. Development in Gloucestershire that discharges (directly or via combined sewers) to the Severn catchment may be subject to nutrient neutrality requirements, depending on the catchment boundary and the sensitivity of the affected site. LPAs check affected postcode areas; developers should check with the relevant LPA and Natural England early in the process.
+Nutrient neutrality does not apply to all development near the Severn or Avon catchment. Whether it is engaged is catchment- and proposal-specific, so use catchment-specific wording and link to current Natural England and local planning authority advice.
 
 ## Related
 [[habitats-regulations-assessment]] · [[Nature Restoration Fund]] · [[Conservation of Habitats and Species Regulations 2017]] · [[Natural England]] · [[SSSI]] · [[Flooding and Natural Flood Management]] · [[Local Planning Authority]] · [[Planning Application]]

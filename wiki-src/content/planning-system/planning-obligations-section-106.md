@@ -31,7 +31,7 @@ Where on-site measures aren't enough, Section 106 agreements often secure:
 
 ## How it differs from CIL
 
-Section 106 is negotiated and specific to a site; the [[Community Infrastructure Levy]] is a fixed charge per square metre that funds infrastructure across the wider area. Section 106 is the usual route for biodiversity and protected-species measures, while CIL tends to fund things like roads, schools, and open space. The two can be combined for the same project where this is properly documented.
+Section 106 is negotiated and specific to a site; the [[Community Infrastructure Levy]] is a fixed charge per square metre that funds infrastructure across the wider area. Section 106 is the usual route for biodiversity and protected-species measures, while CIL tends to fund things like roads, schools, and open space. The two can be combined for the same project where this is properly documented. A planning obligation may be used only where it is necessary to make the development acceptable in planning terms, directly related to the development, and fairly and reasonably related in scale and kind. It can operate alongside CIL where the statutory tests are met.
 
 ## Related
 

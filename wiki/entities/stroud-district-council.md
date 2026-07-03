@@ -14,6 +14,8 @@ Planning applications for Stroud District can be searched on the Stroud District
 
 ## Local Plan
 
+> Check the Council's live planning-policy webpage and record the date checked. Where a review has begun, state the consultation stage and avoid describing options, calls for sites or evidence gathering as proposed allocations.
+
 Stroud District has an adopted Local Plan and is working on updates. The district includes significant ecological assets including:
 - Cotswold AONB (now the Cotswolds National Landscape)
 - Ancient woodlands in the Stroud valleys

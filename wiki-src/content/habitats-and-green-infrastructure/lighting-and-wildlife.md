@@ -9,6 +9,8 @@ aliases: [Artificial Light at Night, ALAN, Light Pollution, Lighting Policy, Dar
 
 Artificial light at night (ALAN) is a significant and often underestimated threat to wildlife. It disrupts the behaviour, navigation, feeding, and reproduction of numerous species. In planning, lighting impacts must be considered for any development that introduces or intensifies artificial lighting near ecologically sensitive features.
 
+Lighting design should be based on the target ecological receptors, baseline darkness, relevant guidance and the risk pathways. A single colour temperature or illuminance value is not a universal legal standard.
+
 ## Why Lighting Matters for Wildlife
 
 Most ecologically sensitive species in Gloucestershire are negatively affected by artificial lighting:
@@ -35,7 +37,7 @@ Several of Gloucestershire's LPAs and the [[Cotswolds National Landscape]] have 
 Natural England's bat standing advice (and the [[Bats in Planning]] guidance) is explicit: lighting of bat commuting routes, roost access points, or foraging habitat requires careful mitigation. Common conditions include:
 - No lighting of bat roost access points
 - Directional, shielded lighting to prevent light spill onto [[Dark Corridors]]
-- Low colour temperature (warm white, <2700K) to reduce invertebrate attraction
+- Warm-white light with a low colour temperature to reduce invertebrate and bat impacts (2700K or lower is commonly advised as guidance, not a fixed legal limit)
 - Motion-sensor activation rather than continuous lighting
 
 ## The Mitigation Hierarchy for Lighting

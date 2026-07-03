@@ -9,6 +9,8 @@ aliases: [SFI, Sustainable Farming Incentive, Countryside Stewardship, ELMs, Env
 
 Agri-environment schemes are government-funded programmes that pay farmers and land managers to manage their land in ways that benefit the environment, including wildlife habitat creation, water quality improvement, and carbon sequestration. They are the primary mechanism through which the Local Nature Recovery Strategy can be delivered on agricultural land.
 
+> **Check before relying on figures.** Scheme names, eligibility, agreements, payment rates and application windows change. Link to current Defra or Rural Payments Agency guidance and display a last-checked date. Do not publish fixed payment figures without that date.
+
 ## Why They Matter for Planning
 
 Over 75% of Gloucestershire's land is in agricultural or horticultural use. Agri-environment schemes are how most nature recovery actually happens on the ground — enabling farmers to create habitats, restore hedgerows, manage grasslands, and improve watercourses in a financially viable way. Planning policy increasingly references these schemes as a delivery mechanism for Biodiversity Net Gain off-site habitat creation.

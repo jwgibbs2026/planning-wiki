@@ -19,6 +19,8 @@ Parish councils can:
 - Apply for grants to fund local projects
 - Receive a share of Community Infrastructure Levy receipts once an NDP is in place
 
+In parished areas, the neighbourhood portion of CIL is normally passed to the parish or town council under the Regulations. The amount and expenditure rules depend on the made-neighbourhood-plan position, statutory cap and charging authority arrangements.
+
 ## The Biodiversity Duty
 
 Under the Environment Act 2021 and the earlier Natural Environment and Rural Communities Act 2006, parish councils have a statutory duty to have regard to biodiversity in exercising their functions. This includes:

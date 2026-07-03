@@ -7,7 +7,7 @@ aliases: [NDP, Neighbourhood Plans, Neighbourhood Planning]
 
 # Neighbourhood Development Plan
 
-A Neighbourhood Development Plan (NDP) is a community-produced planning document that sets out policies for a defined local area. NDPs are produced by parish or town councils and, once "made" (adopted), they carry legal weight in planning decisions.
+A Neighbourhood Development Plan (NDP) is a community-produced planning document that sets out policies for a defined local area. NDPs are produced by parish or town councils and, once "made" (adopted), they carry legal weight in planning decisions. Once made, a neighbourhood development plan forms part of the statutory development plan. It must meet the legal basic conditions and be in general conformity with the strategic policies of the development plan. It does not itself grant permission except through a neighbourhood development order.
 
 ## Background
 

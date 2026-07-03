@@ -31,7 +31,7 @@ To demonstrate public interest, applicants must address:
 
 ## Defining "major development" in an AONB
 
-There is **no blanket definition** of major development in the AONB context. The NPPF definition (footnote 67) differs from the Town and Country Planning (Development Management Procedure) Order 2015 thresholds. A development that falls below DMP Order thresholds may still constitute major development in the NPPF sense, and vice versa.
+Whether development is major for the protected-landscape policy is a matter of judgment in the context of the proposal, its scale, character, setting and potential effects. It is not necessarily the same as the statutory major-development threshold. There is **no blanket definition** of major development in the AONB context. The NPPF definition (footnote 67) differs from the Town and Country Planning (Development Management Procedure) Order 2015 thresholds. A development that falls below DMP Order thresholds may still constitute major development in the NPPF sense, and vice versa.
 
 The test is whether a development **could have a significant adverse impact on the natural beauty** of the AONB, including its:
 - Landscape quality and scenic quality

@@ -10,6 +10,8 @@ sources: []
 
 The Department for Environment, Food and Rural Affairs (Defra) is the UK central government department responsible for environmental protection, food production, the rural economy, and biodiversity policy in England. It is the lead department for the [[Environment Act 2021]] and the policy owner for [[Biodiversity Net Gain]], [[Local Nature Recovery Strategy|Local Nature Recovery Strategies]], and the wider nature-recovery framework.
 
+Defra sets policy and may make regulations or guidance. It does not decide ordinary planning applications. Avoid presenting announced reforms as current legal requirements until the operative legislation and commencement provisions are in force.
+
 Defra sets the statutory and policy framework that bodies such as [[Natural England]] and the [[Environment Agency]] then deliver on the ground. Its responsibilities relevant to planning include the design of the [[Biodiversity Metric]], the [[Nature Restoration Fund]] and Environmental Delivery Plans, agricultural transition and [[Agri-environment Schemes]], and — jointly with [[MHCLG]] — the National Standards for Sustainable Drainage Systems ([[SuDS]]).
 
 ## Gloucestershire Context

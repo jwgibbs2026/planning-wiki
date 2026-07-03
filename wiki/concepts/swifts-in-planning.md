@@ -9,6 +9,8 @@ sources: []
 
 The common swift (*Apus apus*) is a [[Species of Principal Importance]] under the NERC Act 2006 (S41 species) and is protected under the Wildlife and Countryside Act 1981 (WCA 1981) as a wild bird. It has declined by approximately 60% in the UK since 1995 and is on the Red List (UK Birds of Conservation Concern). Swifts have become a specific and growing planning constraint for building renovation, demolition, and conversion.
 
+Swifts receive the general protection that applies to wild birds while nests are in use or being built. Nest bricks or boxes may be required by local policy or planning condition, but they are not a universal statutory substitute for retaining existing nesting sites or avoiding an offence.
+
 ## Why Swifts Are Different
 
 Unlike most wild birds, swifts nest in buildings — specifically in **holes, gaps, and cavities** in older buildings, behind fascia boards, in soffits, and beneath roof tiles. They are **highly site-faithful**: the same birds return to the exact same nest hole year after year, for decades. Losing a nest site is effectively permanent — swifts are very unlikely to colonise new or different buildings even if nest boxes are provided nearby.

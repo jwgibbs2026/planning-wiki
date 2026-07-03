@@ -6,7 +6,7 @@ aliases: [EcIA, Ecological Impact Assessment, Ecological Assessment, Ecological 
 
 # Ecological Impact Assessment
 
-An Ecological Impact Assessment (EcIA) is the systematic process used to identify, predict, evaluate, and communicate the likely effects of a development on ecological receptors (species and habitats), and to identify measures to avoid, mitigate, or compensate for those effects. It is required for most planning applications that affect land with ecological value.
+An Ecological Impact Assessment (EcIA) is the systematic process used to identify, predict, evaluate, and communicate the likely effects of a development on ecological receptors (species and habitats), and to identify measures to avoid, mitigate, or compensate for those effects. EcIA is a professional assessment method used where proportionate to identify and evaluate likely ecological effects. It is not a universal statutory requirement, but the authority must have sufficient information to assess material ecological effects.
 
 ## The EcIA Process
 

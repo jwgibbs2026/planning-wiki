@@ -8,6 +8,8 @@ aliases: [LNRS, Local Nature Recovery Strategies]
 
 A Local Nature Recovery Strategy (LNRS) is a statutory spatial strategy that identifies priorities and opportunities for nature recovery at a local level. LNRS were introduced by the Environment Act 2021.
 
+Gloucestershire's Local Nature Recovery Strategy was published on 13 February 2026. An LNRS identifies priorities and proposals for nature recovery; it is not a statutory site designation, a development allocation or a substitute for site-specific ecological assessment. Relevant public authorities must have regard to relevant LNRSs when complying with the biodiversity duty. The strategy and map may also be material considerations in planning decisions, depending on the circumstances of the case.
+
 ## What Is It?
 
 Each LNRS maps:
@@ -21,7 +23,7 @@ Together, all the LNRS across England will form the spatial backbone of the Natu
 
 A "responsible authority" — typically a county council — leads on preparing the LNRS for their area, working with a wider group of stakeholders including wildlife trusts, farmers, landowners, local authorities, and communities.
 
-In Gloucestershire, **Gloucestershire County Council** is the responsible authority. The **Gloucestershire LNRS was published on 23 February 2026**, with Gloucestershire Wildlife Trust, Gloucestershire Centre for Environmental Records, and a wide stakeholder group as key partners.
+In Gloucestershire, **Gloucestershire County Council** is the responsible authority. The **Gloucestershire LNRS was published on 13 February 2026**, with Gloucestershire Wildlife Trust, Gloucestershire Centre for Environmental Records, and a wide stakeholder group as key partners.
 
 ### Six Key Messages of the Gloucestershire LNRS
 

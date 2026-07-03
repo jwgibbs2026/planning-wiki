@@ -20,7 +20,7 @@ A local plan (not a statutory document) for parish councils to protect and resto
 A legal requirement on public bodies to consider, plan for, and report on what they are doing to conserve and enhance biodiversity.
 
 **Biodiversity Net Gain (BNG)**
-An approach to development that leaves biodiversity in a measurably better state than before. The current minimum requirement for new developments in England is 10%.
+An approach to development that leaves biodiversity in a measurably better state than before. Mandatory BNG for qualifying Town and Country Planning Act 1990 permissions is a Schedule 7A regime with a statutory objective of at least a 10% increase in biodiversity value, subject to exemptions and transitional arrangements.
 
 **[[Biodiversity Gain Plan]] (BGP)**
 The statutory document a developer must submit and the LPA must approve before development can commence, demonstrating how the mandatory 10% (or higher) BNG requirement will be met and maintained for 30 years.
@@ -34,6 +34,9 @@ A set of 12 standards defining what good Green Infrastructure looks like, plus a
 **Community Infrastructure Levy (CIL)**
 A charge on new developments used to fund local infrastructure. Parishes with a made Neighbourhood Development Plan receive 25% of CIL receipts from development in their area.
 
+**Conservation area**
+An area designated by the local planning authority for its special architectural or historic interest. Works to most trees in a conservation area require six weeks' written notice to the LPA under section 211 of the Town and Country Planning Act 1990 — this "section 211 notice" is distinct from consent to work on a tree protected by a [[Tree Preservation Orders|Tree Preservation Order]].
+
 **Conservation of Habitats and Species Regulations 2017**
 UK domestic law implementing the EU Habitats Directive. Protects European Protected Species and designated habitats.
 
@@ -43,11 +46,17 @@ An elected representative at parish, district, borough, or county level.
 **CROW Act 2000**
 The Countryside and Rights of Way Act 2000 — introduced the right to roam over open access land and strengthened [[SSSI]] protections.
 
+**Ecological survey**
+Fieldwork to assess the likely effects of development on species or habitats. Whether a survey is needed is evidence-led and proportionate to the proposal; the suitability of habitat alone is not an automatic legal requirement to survey.
+
 **Environment Act 2021**
 The UK's post-Brexit environmental protection framework; introduced mandatory Biodiversity Net Gain, the strengthened Biodiversity Duty, and the Office for Environmental Protection.
 
 **Green Infrastructure (GI)**
 A network of multi-functional green and blue spaces and features that delivers benefits for nature, people, and climate simultaneously.
+
+**Habitats site**
+The NPPF term for Special Areas of Conservation, Special Protection Areas and related sites protected under the Conservation of Habitats and Species Regulations 2017. National policy also applies the same protection to Ramsar sites.
 
 **Hedgerows Regulations 1997**
 Protects important rural hedgerows from removal without permission from the Local Planning Authority.

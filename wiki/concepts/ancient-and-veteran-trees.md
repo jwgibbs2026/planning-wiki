@@ -12,6 +12,8 @@ sources: ["Natural England - Ancient Woodland Planning Guidance.md"]
 
 Ancient and veteran trees are individually significant trees that receive strong protection in the planning system. They are classified as **irreplaceable** — like ancient woodland, they cannot be recreated, and compensation alone cannot justify a planning approval that would damage or destroy them.
 
+Ancient and veteran trees are irreplaceable habitat for national planning policy purposes. Their protection is distinct from TPO status. Assessment should address direct and indirect effects, including root protection, hydrology, shading, compaction and construction damage.
+
 ---
 
 ## Definitions

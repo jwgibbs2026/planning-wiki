@@ -13,6 +13,8 @@ sources: ["Cotswolds National Landscape Management Plan 2025-2030.pdf"]
 
 The Cotswolds National Landscape (CNL) is the **largest Area of Outstanding Natural Beauty (AONB) in England** and the third largest protected landscape in England. It covers 787 square miles (2,038 km²) and spans 15 local authority areas across Gloucestershire, Oxfordshire, Wiltshire, Warwickshire, Worcestershire, Bath & North East Somerset, and South Gloucestershire.
 
+The legal duty is the section 85 duty to seek to further the purpose of conserving and enhancing natural beauty. The Management Plan is an important material consideration, but it is not itself the statutory development plan unless adopted through the plan-making system.
+
 The designation was created in 1966 and extended in 1990. The area was rebranded as a "National Landscape" in June 2020, though AONB remains the legal designation. It is classified as an IUCN Category V Protected Landscape.
 
 ---

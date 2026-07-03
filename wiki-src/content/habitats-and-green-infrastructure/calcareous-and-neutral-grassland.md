@@ -10,6 +10,8 @@ sources: []
 
 Species-rich grassland is among the most threatened habitats in England. Both calcareous (limestone) and neutral grassland types are **Priority Habitats** under the NERC Act 2006 S41 list and are key targets for the Gloucestershire LNRS and [[agri-environment-schemes|agri-environment schemes]]. Gloucestershire holds some of the most important remaining areas of both types in England.
 
+Use a qualified ecologist's survey and the current habitat classification system. Do not assign a National Vegetation Classification community or legal status from aerial imagery, photographs or a broad habitat label alone.
+
 ## Types of Species-Rich Grassland
 
 ### Calcareous Grassland (Limestone / Chalk Grassland)

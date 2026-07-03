@@ -12,6 +12,8 @@ sources: ["Natural England - Ancient Woodland Planning Guidance.md"]
 
 The Forestry Commission is the UK government's forestry authority for England (and, separately, Scotland). In the planning context, it acts as a **non-statutory consultee** for planning applications that affect ancient woodland.
 
+The Forestry Commission has regulatory and advisory roles, including in relation to felling licences and woodland. Its role in a planning case depends on the issue and statutory procedure; avoid ranking its advice as inherently "less formal".
+
 ---
 
 ## Role in planning

@@ -14,6 +14,8 @@ Planning applications for Cheltenham can be searched on the Cheltenham Borough C
 
 ## Local Plan
 
+> Check the Council's live planning-policy webpage and record the date checked. Identify the adopted plan separately from any joint, strategic or emerging document, and do not rely on an undated summary.
+
 Cheltenham is preparing a joint **Strategic and Local Plan** together with Gloucester City Council and Tewkesbury Borough Council. This replaces the previous Joint Core Strategy (JCS).
 
 In March 2024, Cheltenham Borough Council **declared a nature emergency** — the first of the Gloucestershire districts to do so, following a mobilisation campaign by Gloucestershire Wildlife Trust and over 500 community responses to the strategic plan consultation.

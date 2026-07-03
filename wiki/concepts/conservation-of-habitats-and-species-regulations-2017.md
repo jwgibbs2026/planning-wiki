@@ -7,40 +7,25 @@ year: 2017
 
 # Conservation of Habitats and Species Regulations 2017
 
-> **Note on versions**: The operative instrument is the **Conservation of Habitats and Species Regulations 2017** (SI 2017/1012). The 2017 Regulations consolidated and replaced the 2010 version; all current Natural England guidance, EPS licences, and HRA decisions are made under the 2017 instrument. The 2010 version is no longer in force.
+## Purpose
 
-The Conservation of Habitats and Species Regulations 2017 (often called the "Habitats Regulations") implement the EU Habitats Directive and Birds Directive in domestic UK law. Although the UK has left the EU, these protections have been retained and preserved in domestic legislation.
+The Conservation of Habitats and Species Regulations 2017 are the principal onshore Habitats Regulations for England and Wales. They include provisions for habitats sites, European protected species, licensing and assessment of plans and projects. They are domestic law and continue to apply after the United Kingdom’s departure from the European Union, as amended.
 
-## What They Protect
+## Habitats sites
 
-### European Protected Species
-The Regulations give the strongest level of legal protection to "European Protected Species" (EPS), which include:
-- All bat species
-- Great crested newts
-- Dormice
-- Otters
-- Water voles (partial)
-- Various invertebrates and plants
+The Regulations provide the assessment framework for Special Areas of Conservation and Special Protection Areas. In planning policy these are referred to as habitats sites. A proposal must be considered for likely significant effects, alone and in combination, where it is not directly connected with or necessary to the conservation management of the site.
 
-It is an offence to deliberately capture, injure or kill an EPS, deliberately disturb them (including at roost or nest), or damage or destroy a breeding site or resting place.
+## European protected species
 
-### Protected Habitats
-The Regulations protect **Special Areas of Conservation (SACs)** and **Special Protection Areas (SPAs)** — the most important wildlife sites in Europe. In England, these largely overlap with [[SSSI|SSSIs]].
+European protected species are identified through the Regulations and the relevant Schedules. In England, the principal planning-relevant animal examples include all bat species, great crested newt, hazel dormouse and otter. Water vole is not a European protected species. Water voles receive separate protection under the Wildlife and Countryside Act 1981.
 
-## Habitats Regulations Assessment (HRA)
+## Offences and licences
 
-Any plan or project that may significantly affect a SAC or SPA must undergo a **Habitats Regulations Assessment (HRA)** before consent is given. LPAs must carry out HRAs for Local Plans and relevant planning applications.
+For European protected species, the precise offences and licensing tests must be taken from the operative regulations and current Natural England guidance. Do not simplify the law into a claim that every effect requires a licence. The relevant issue is whether the proposal would otherwise commit an offence, whether avoidance is possible, and, where a licence is required, whether the statutory licensing tests can be met.
 
-The Nature Restoration Fund (Planning and Infrastructure Act 2025) introduces Environmental Delivery Plans that can replace the requirement for site-specific HRAs for covered development types — the first significant change to how HRA obligations are met since the Regulations came into force.
+## Nature Restoration Fund and EDPs
 
-## EPS Mitigation Licensing
-
-Where a development cannot avoid affecting an EPS, the developer must obtain a mitigation licence from Natural England. The licence is only granted if all three tests are met:
-1. There is no satisfactory alternative
-2. The development is in the overriding public interest
-3. The favourable conservation status of the species is maintained
-
-This is a powerful protection — if a developer cannot demonstrate these three tests, the licence (and therefore the development) cannot proceed. See [[EPS Mitigation Licence]] for full detail.
+The Planning and Infrastructure Act 2025 provides for Environmental Delivery Plans and the Nature Restoration Fund. Do not say that an EDP generally replaces Habitats Regulations Assessment or protected-species licensing. Any legal effect depends on an operative EDP and its exact coverage, including the environmental feature, geographical area, development type and statutory mechanism.
 
 ## Related
 [[Wildlife and Countryside Act 1981]] · [[European Protected Species]] · [[EPS Mitigation Licence]] · [[SSSI]] · [[Natural England]] · [[Nature Restoration Fund]] · [[Planning Application]] · [[Biodiversity Net Gain]] · [[Habitats and Ecosystems]]

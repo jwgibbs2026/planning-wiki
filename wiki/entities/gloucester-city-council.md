@@ -14,6 +14,8 @@ Planning applications for Gloucester City can be searched on the Gloucester City
 
 ## Local Plan
 
+> Check the Council's live planning-policy webpage and record the date checked. Identify the current adopted development plan, any strategic plan relationship and the status of revisions separately.
+
 Gloucester City is preparing a joint **Strategic and Local Plan** together with Cheltenham Borough Council and Tewkesbury Borough Council.
 
 Following the community engagement campaign led by Gloucestershire Wildlife Trust in early 2024, Gloucester City Council was one of the last district councils in Gloucestershire to declare a nature emergency (following Cheltenham in March 2024).

@@ -21,7 +21,7 @@ Unlike an NDP, a VDS does not allocate land or create planning policies — it p
 
 ## Status in Planning
 
-A VDS has no statutory weight on its own. Its influence depends on:
+A VDS has planning weight only to the extent that it has been adopted or incorporated into the planning framework, for example as a supplementary planning document or through a made neighbourhood development plan. Otherwise it may be relevant evidence or community guidance but is not development-plan policy. A VDS has no statutory weight on its own. Its influence depends on:
 - Whether the LPA has formally **adopted it as a material consideration** (supplementary planning guidance)
 - Whether the Local Plan includes a policy referring to it
 - Whether an NDP references it
