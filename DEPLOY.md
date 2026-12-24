@@ -49,17 +49,35 @@ No software, no commands. (You can also edit on your PC and push, if you prefer.
 
 ## Refreshing the map data
 
-The map reads `dashboard/planning_dashboard/web/applications.geojson`, a snapshot
-exported from your local database. To update it:
+The map updates itself. Once a day a GitHub Actions job
+(`.github/workflows/update-map-data.yml`) asks PlanIt for changed applications
+and saves the result to the repository's **`map-data`** branch, which the live map
+reads directly. The job doesn't touch `main`.
+
+- **Run it now:** GitHub ▸ **Actions** ▸ **Update map data** ▸ **Run workflow**.
+- **If a run fails**, the map keeps the last good data, and the next run catches
+  up. When the data is more than 3 days old, the map says so.
+- Don't delete the `map-data` branch: it holds the current data. Without it the
+  map falls back to the old copy shipped with the site (`applications.geojson`).
+- If Netlify is set to build **all** branches, exclude `map-data` under
+  **Site configuration ▸ Build & deploy ▸ Branches and deploy contexts**.
+
+## The Local Nature Recovery Strategy (LNRS) layers
+
+These are streamed from GCER's public map services when someone ticks them, so
+edits GCER make to a layer appear on the map by themselves. Only the names,
+colours and pop-up settings are stored here, in `lnrs.json`.
+
+If GCER publish a **new version** of their map, or a layer starts showing
+"Couldn't load from GCER", rebuild that file and commit it:
 
 ```powershell
-cd "Planning toolkit wiki\dashboard"
-.\.venv\Scripts\python.exe scripts\run_import.py        # fetch latest applications
-$env:PYTHONPATH="."; .\.venv\Scripts\python.exe scripts\export_static.py   # rewrite the static files
+node dashboard\scripts\build_lnrs_config.mjs
 ```
 
-Then commit the updated `applications.geojson` (and `authorities.json`) — Netlify
-redeploys with the fresh data. The Guide and Wiki don't need this step.
+(First time only: run `npm ci` inside `wiki-src`.) The council boundaries and the
+very large "Nature Recovery Network (detail)" layer are left out on purpose; the
+list is at the top of the script.
 
 ---
 
@@ -69,7 +87,7 @@ redeploys with the fresh data. The Guide and Wiki don't need this step.
 |------------------|--------|----------|
 | Toolkit Guide    | `dashboard/planning_dashboard/web/guide.html` | `/` |
 | Planning Wiki    | `wiki-src/content/…` (Quartz markdown)        | `/wiki/` |
-| Planning Map     | `…/web/index.html`, `app.js`, `applications.geojson` | `/map/` |
+| Planning Map     | `…/web/index.html`, `app.js`, `lnrs.js`, `lnrs.json`, `applications.geojson` | `/map/` |
 | Shared nav bar   | `…/web/nav.js`                                | every page |
 | Build recipe     | `netlify.toml` + `build-static.mjs`           | — |
 

@@ -21,8 +21,9 @@ from . import config
 
 log = logging.getLogger(__name__)
 
-PAGE_SIZE = 300  # PlanIt's maximum page size
+PAGE_SIZE = 300  # default page size
 MAX_RETRIES = 5
+MAX_RETRY_AFTER = 900  # seconds; cap on honouring a Retry-After header
 
 
 class PlanItError(RuntimeError):
@@ -53,6 +54,10 @@ class PlanItClient:
                         f"{resp.status_code} from PlanIt after {attempt} attempts: {url}"
                     )
                 wait = backoff ** attempt
+                # PlanIt says how long its rate limit lasts (often minutes).
+                retry_after = resp.headers.get("Retry-After", "")
+                if retry_after.isdigit():
+                    wait = max(wait, min(int(retry_after) + 1, MAX_RETRY_AFTER))
                 log.warning(
                     "PlanIt %s (attempt %d/%d) -> backing off %.1fs",
                     resp.status_code, attempt, MAX_RETRIES, wait,
@@ -69,22 +74,30 @@ class PlanItClient:
         *,
         recent: int | None = None,
         changed_start: str | None = None,
+        received_start: str | None = None,
+        include_sub_areas: bool = False,
+        page_size: int = PAGE_SIZE,
     ) -> Iterator[dict]:
         """Yield raw PlanIt application records for an authority.
 
         Use ``recent`` (days) for a backfill, or ``changed_start`` (ISO date/
-        datetime) for an incremental sync of only changed records. Results are
+        datetime) for an incremental sync of only changed records.
+        ``received_start`` (ISO date) skips applications received earlier. Set
+        ``include_sub_areas`` to include a county's districts. Results are
         paginated transparently.
         """
         params: dict[str, object] = {
             "auth": auth,
-            "no_kin": "true",  # this authority only, exclude sub-areas
-            "pg_sz": PAGE_SIZE,
+            "pg_sz": page_size,
         }
+        if not include_sub_areas:
+            params["no_kin"] = "true"
         if changed_start:
             params["changed_start"] = changed_start
         elif recent is not None:
             params["recent"] = recent
+        if received_start:
+            params["start_date"] = received_start
 
         page = 1
         seen = 0
@@ -98,7 +111,7 @@ class PlanItClient:
                 yield rec
             seen += len(records)
             total = data.get("total", seen)
-            if seen >= total or len(records) < PAGE_SIZE:
+            if seen >= total or len(records) < page_size:
                 break
             page += 1
             time.sleep(self.delay)

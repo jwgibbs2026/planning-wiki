@@ -12,13 +12,13 @@
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
   <div id="content-row">
   <div id="sidebar">
     <h1>Gloucestershire Planning</h1>
-    <p class="muted">Live/recent applications across the seven local authorities.
+    <p class="muted">Recent applications across the seven local authorities, updated daily.
       Source: <a href="https://www.planit.org.uk/" target="_blank" rel="noopener">PlanIt</a>.</p>
 
     <label>Authority
@@ -39,6 +39,9 @@
     <button id="apply">Apply filters</button>
 
     <div id="count" class="muted"></div>
+
+    <h2>Local Nature Recovery Strategy</h2>
+    <div id="lnrs"></div>
   </div>
   <div id="map"></div>
   </div>
@@ -46,7 +49,8 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=5"></script>
+  <script src="lnrs.js?v=1"></script>
   <script src="/nav.js" defer></script>
 </body>
 </html>

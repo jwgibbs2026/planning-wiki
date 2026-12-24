@@ -1,0 +1,77 @@
+# Once a day, fetch changed planning applications from PlanIt and save the map's
+# data file to the `map-data` branch, which the live map reads directly. Nothing
+# is committed to `main`, so the site itself is not changed by an update.
+#
+# To run it by hand: GitHub > Actions > Update map data > Run workflow.
+name: Update map data
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # 05:17 UTC daily
+  workflow_dispatch:
+  push: # also run when the job itself is changed
+    branches: [main]
+    paths:
+      - .github/workflows/update-map-data.yml
+      - dashboard/scripts/update_map_data.py
+
+permissions:
+  contents: write # push the map-data branch
+  actions: write # keep the schedule enabled (see last step)
+
+concurrency:
+  group: update-map-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DATA_BRANCH: map-data
+      DATA_FILE: applications.geojson
+      BUNDLED: dashboard/planning_dashboard/web/applications.geojson
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install "requests>=2.31"
+
+      - name: Get the previous data
+        run: |
+          # Only the very first run has no branch yet and starts from the bundled
+          # file. Any other failure here must stop the job, not reset the data.
+          if [ -n "$(git ls-remote --heads origin "refs/heads/$DATA_BRANCH")" ]; then
+            git fetch --depth=1 origin "refs/heads/$DATA_BRANCH"
+            git show "FETCH_HEAD:$DATA_FILE" > "$RUNNER_TEMP/previous.geojson"
+          else
+            cp "$BUNDLED" "$RUNNER_TEMP/previous.geojson"
+          fi
+
+      - name: Fetch changes from PlanIt
+        run: |
+          mkdir "$RUNNER_TEMP/out"
+          python dashboard/scripts/update_map_data.py \
+            --previous "$RUNNER_TEMP/previous.geojson" \
+            --output "$RUNNER_TEMP/out/$DATA_FILE"
+
+      - name: Save to the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A single fresh commit each day, so the repository does not grow.
+          cd "$RUNNER_TEMP/out"
+          git init -q -b "$DATA_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DATA_FILE"
+          git commit -q -m "Update map data $(date -u +%F)"
+          git push --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" "$DATA_BRANCH"
+
+      - name: Keep the daily schedule enabled
+        # GitHub pauses schedules in public repositories after 60 quiet days.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update-map-data.yml/enable"

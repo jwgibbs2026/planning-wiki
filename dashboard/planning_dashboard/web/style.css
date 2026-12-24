@@ -39,3 +39,24 @@ button#apply:hover { filter: brightness(0.95); }
 .popup .meta { font-size: 0.8rem; color: var(--muted); margin: 2px 0; }
 .popup .desc { font-size: 0.85rem; margin: 6px 0; }
 .popup a { color: var(--accent); font-weight: 600; }
+
+/* LNRS layer panel */
+#lnrs details { border-top: 1px solid var(--border); padding: 8px 0; }
+#lnrs summary { font-size: 0.85rem; font-weight: 600; cursor: pointer; line-height: 1.35; }
+#lnrs .lnrs-count { color: var(--accent); }
+#lnrs label { display: flex; align-items: flex-start; gap: 7px; margin: 8px 0 0; font-size: 0.8rem; font-weight: 400; line-height: 1.35; cursor: pointer; }
+#lnrs label.lnrs-grid { font-weight: 600; margin: 0 0 10px; }
+#lnrs input { margin: 2px 0 0; flex: none; }
+#lnrs small { display: block; color: var(--muted); }
+#lnrs button { margin-top: 6px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; background: #fff; font: inherit; font-size: 0.8rem; cursor: pointer; }
+.lnrs-swatch { flex: none; width: 22px; height: 15px; border: 1px solid; }
+.lnrs-legend { margin: 4px 0 0 21px; font-size: 0.76rem; }
+.lnrs-legend div { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+
+.lnrs-popup section + section { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+.lnrs-popup p { margin: 6px 0; font-size: 0.8rem; }
+.lnrs-popup h4 { margin: 10px 0 0; padding: 6px 8px; color: #fff; font-size: 0.85rem; }
+.lnrs-popup table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.lnrs-popup th, .lnrs-popup td { padding: 4px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.lnrs-popup th { font-weight: 600; color: var(--muted); }
+.lnrs-popup .lnrs-measures th { width: 1%; white-space: nowrap; }

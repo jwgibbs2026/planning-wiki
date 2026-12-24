@@ -6,7 +6,7 @@
 //     index.html              ← Toolkit Guide (site root / opening tab)
 //     nav.js                  ← shared top nav bar
 //     map/                    ← Planning Map (Leaflet + static data)
-//       index.html app.js style.css authorities.json applications.geojson
+//       index.html app.js lnrs.js lnrs.json style.css authorities.json applications.geojson
 //       layers/*.geojson
 //     wiki/                   ← built Quartz site, nav.js injected into each page
 import { promises as fs } from "node:fs";
@@ -72,7 +72,7 @@ async function main() {
   await copy(path.join(WEB, "assets"), path.join(DIST, "assets"));
 
   // 3. Planning Map assets + static data.
-  for (const f of ["index.html", "app.js", "style.css", "authorities.json", "applications.geojson"]) {
+  for (const f of ["index.html", "app.js", "lnrs.js", "lnrs.json", "style.css", "authorities.json", "applications.geojson"]) {
     await fs.copyFile(path.join(WEB, f), path.join(DIST, "map", f));
   }
   // Designation overlay layers (whatever is present).

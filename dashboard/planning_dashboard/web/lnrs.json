@@ -1,0 +1,1869 @@
+{
+ "source": "https://experience.arcgis.com/experience/a9c40a55e53a4f75a90fbff670fbefd2",
+ "webmap": "8f3f6eeeed7348189a57a3dd24845410",
+ "groups": [
+  {
+   "title": "Areas of Particular Importance for Biodiversity",
+   "layers": [
+    {
+     "title": "Areas of Particular Importance for Biodiversity - summary layer",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Glos_APIB_v3_3_ALL_merged_simplified_2m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(250,41,69,0.251)",
+      "stroke": "rgba(13,0,2,0.502)",
+      "width": 0.5
+     },
+     "popup": {
+      "title": "Areas of Particular Importance for Biodiversity - total coverage",
+      "html": "<p>A merged layer to show coverage of all the currently known Areas of Particular Importance for Biodiversity, including statutory protected areas, local designations and irreplaceable habitats.</p>"
+     }
+    },
+    {
+     "title": "Statutory protected sites of importance",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Statutory_protected_sites_of_importance/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Statutory protected site: {name}",
+      "fields": [
+       {
+        "name": "name",
+        "label": "name"
+       },
+       {
+        "name": "status",
+        "label": "status"
+       },
+       {
+        "name": "datainfo",
+        "label": "datainfo"
+       },
+       {
+        "name": "datasource",
+        "label": "datasource"
+       },
+       {
+        "name": "id",
+        "label": "id"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Non statutory sites of importance",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Non_statutory_sites_of_importance/FeatureServer/0",
+     "style": {
+      "fill": "rgba(94,201,247,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Non-statutory sites of importance",
+      "fields": [
+       {
+        "name": "status",
+        "label": "status"
+       },
+       {
+        "name": "type",
+        "label": "type"
+       },
+       {
+        "name": "area_ha",
+        "label": "area_ha"
+       },
+       {
+        "name": "datainfo",
+        "label": "datainfo"
+       },
+       {
+        "name": "datasource",
+        "label": "datasource"
+       },
+       {
+        "name": "feature_id",
+        "label": "feature_id"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Irreplaceable habitats",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Glos_APIB_irreplaceable_v3_3_simp2m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(250,41,69,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATBAMAAACAfiv/AAAAGFBMVEVMaXH/AH/6KUT/AFX6KUT6KUX4KEX6KUVn6h/zAAAAB3RSTlMAAqcDoKFRuhYWkQAAAAlwSFlzAAALEwAACxMBAJqcGAAAADVJREFUeJxjUGaAABF3BgEIizG8FCrGIFIEk2Z0VzaAC8JYjO4w6YEQZAgPhEkzlELdzsAGALQQC1AjiSSiAAAAAElFTkSuQmCC",
+       "w": 9.428,
+       "h": 9.428
+      }
+     },
+     "popup": {
+      "title": "Irreplaceable habitats: {themename}",
+      "fields": [
+       {
+        "name": "subtype",
+        "label": "subtype"
+       },
+       {
+        "name": "status",
+        "label": "status"
+       },
+       {
+        "name": "area_ha",
+        "label": "area_ha"
+       },
+       {
+        "name": "datasource",
+        "label": "datasource"
+       },
+       {
+        "name": "datainfo",
+        "label": "datainfo"
+       },
+       {
+        "name": "notes",
+        "label": "notes"
+       },
+       {
+        "name": "id",
+        "label": "id"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Irreplaceable trees",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Irreplaceable_trees/FeatureServer/0",
+     "style": {
+      "fill": "rgba(255,0,0,0.502)",
+      "stroke": "rgba(255,0,0,0.49)",
+      "width": 0,
+      "radius": 1.5
+     },
+     "popup": {
+      "title": "Irreplaceable trees",
+      "fields": [
+       {
+        "name": "Species",
+        "label": "Species"
+       },
+       {
+        "name": "VeteranStatus",
+        "label": "VeteranStatus"
+       },
+       {
+        "name": "SpecialStatus",
+        "label": "SpecialStatus"
+       },
+       {
+        "name": "LivingStatus",
+        "label": "LivingStatus"
+       },
+       {
+        "name": "StandingStatus",
+        "label": "StandingStatus"
+       },
+       {
+        "name": "PublicAccessibilityStatus",
+        "label": "PublicAccessibilityStatus"
+       },
+       {
+        "name": "datasource",
+        "label": "datasource"
+       },
+       {
+        "name": "datainfo",
+        "label": "datainfo"
+       },
+       {
+        "name": "Id",
+        "label": "Id"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Areas that Could Become of Particular Importance for Biodiversity - Potential Measures",
+   "layers": [
+    {
+     "title": "Areas that Could Become of Particular Importance for Biodiversity - summary layer",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/ACBPIB_ALL_v3_44_cleaned_simp4m_final/FeatureServer/0",
+     "style": {
+      "fill": "rgba(43,204,252,0.2)",
+      "stroke": "rgba(8,56,153,0.502)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Areas that Could Become of Particular Importance for Biodiversity - summary of coverage",
+      "html": "<p>A merged layer to show coverage of all the Areas which Could Become of Particular Importance for Biodiversity, comprising all the Potential Measures layers for the main habitat types, minus existing Areas of Particular Importance for Biodiversity.&nbsp;</p><p>Note that this layer has been simplified to improve speed of loading on the web map and give a general impression of coverage; the individual Potential Measures layers have clearer map resolution and are recommended for when the map is zoomed in close.</p>"
+     }
+    },
+    {
+     "title": "001 Manage lowland calcareous grassland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/001_Manage_lowland_calcareous_grassland_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(130,205,76,0.722)",
+      "stroke": "rgba(0,0,0,0.529)",
+      "width": 0.751
+     }
+    },
+    {
+     "title": "002 Restore and create lowland calcareous grassland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/002_Restore_and_create_lowland_calcareous_grassland_v3_42/FeatureServer/0",
+     "style": {
+      "fill": "rgba(245,120,226,0.541)",
+      "stroke": "rgba(24,184,13,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "003 Manage neutral grassland and lowland meadows",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/003_Manage_neutral_grassland_and_lowland_meadows_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(163,163,16,0.749)",
+      "stroke": "rgba(51,125,11,0.58)",
+      "width": 1
+     }
+    },
+    {
+     "title": "004 Restore and create neutral grassland and lowland meadows",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/004_Restore_and_create_neutral_grassland_and_lowland_meadows_v3_41_ALL_cleaned_simp4m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(24,184,13,0.502)",
+      "stroke": "rgba(21,153,9,0.729)",
+      "width": 1
+     }
+    },
+    {
+     "title": "005 Manage floodplain meadows",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/005_Manage_floodplain_meadows_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(61,132,161,0.749)",
+      "stroke": "rgba(61,132,161,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "006 Restore and create floodplain meadows",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/006_Restore_and_create_floodplain_meadows_v3_3_no_parkland/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(109,187,67,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 128,
+       "h": 128
+      }
+     }
+    },
+    {
+     "title": "007 Manage acid grassland and heath",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/007_Manage_acid_grassland_and_heath_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(166,76,205,0.749)",
+      "stroke": "rgba(166,76,205,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "008 Restore and create acid grassland and heath",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/008_Restore_and_create_acid_grassland_and_heath_v3_3_no_parkland/FeatureServer/0",
+     "style": {
+      "fill": "rgba(216,242,15,0.749)",
+      "stroke": "rgba(109,187,67,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "009 Manage ancient semi-natural woodland, semi-natural woodland and other broadleaved woodland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/009_Manage_ancient_semi_natural_woodland_etc_v3_3_simp_2m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(50,128,27,0.749)",
+      "stroke": "rgba(15,128,38,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "010 Expand and buffer ancient and semi-natural woodland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/010_Expand_and_buffer_ancient_and_semi_natural_woodland_v3_42/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(109,187,67,0.788)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     }
+    },
+    {
+     "title": "012 Restore plantations on ancient woodland sites",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/012_Restore_plantations_on_ancient_woodland_sites_v3_41_network_only/FeatureServer/0",
+     "style": {
+      "fill": "rgba(10,140,166,0.502)",
+      "stroke": "rgba(21,153,9,0.678)",
+      "width": 1
+     }
+    },
+    {
+     "title": "013 Manage and expand wet woodland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/013_Manage_and_expand_wet_woodland_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "014 Create mixed mosaic habitats including scrub and orchard",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/014_Create_mixed_mosaic_habitats_including_scrub_and_orchard_v3_42_simp2m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(133,98,12,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEXjngCFYgziAtX3AAAAAXRSTlNSxYPovgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAn5JREFUeJytmFmWwyAMBHWFuv9l52ViYhAtGZD7I4lZCm0omTHDBv0/cr13Q9OaaJptgLWBcZdbSZuWYKoAkzsJ7JXDnAMYxoLohcdN6w8AdmdOOODP6g9wGAqAVIvLKgB8xn4DvbEDp3vmBcBDRixOs0wu5wAnYeOeWAcgysYzhjK63eQNQFDa665TBTi5wmhp67NLegYnAIIgzuig6VIFPPWXQWEEOAUwTfUV1GDiS0dfLvYBFhosdwSiCvhIWjnpri7eBCA+626ZYAsA2ovL3lzkrs9PN40jALll4jEaPwX8a2yVP3UdxA29DrjkG5dmtCBGPwvZBjCtkJUTuGllADlIuvou4COxQMW3O+HDzTsaW4Am31LdRPRYBDC+D5Ec7mvUVqgCvtLVFQxeh+Q/+dgECCtHurznkzgE4F9Jd0aJ4BBA5o1yza+gCngOotqYHssRAPVwh2z8FruPCEpxE0C0VxmsHKMKSPTQet4DMJj6+8MmaCHCIUoAlr0Z29tmOC0GrNRxvzhsNFQBSnp6YeMeAG94S44zP/w2pgr4KndKV18Q3ENA0233Xaerd+8UwP2erZRVPPCPARZ0taSf5SngACA0Mf01exLbAKZmFi+XME4BZAaNCy5PXGypAkz44h/CrEXB2AWYn11LdtIN2AZYn8bfrCrlOHWcAniwbDd+tg2wjOF6+mg/7wG0VnKZrlkG0FvY3xfN0XmkAgglMr2x21YBBFbObUcmmzrgUvSfLeGujgNVwCie+t1SFbMKIOdcke4jttwAWQPYXMnple2D2C2rAda1v8MptOin5kByoXVmzwHWBUQ3j+8nl0p9y08ByYUO4/5QjeuAP81zOLdj+KmpAAAAAElFTkSuQmCC",
+       "w": 64,
+       "h": 64
+      }
+     }
+    },
+    {
+     "title": "015 Manage wood pasture and parkland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/015_Manage_wood_pasture_and_parkland_v3_1/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(6,116,0,1)",
+      "width": 0.24,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqBAMAAAA37dRoAAAAMFBMVEVzTCcXdA9zSyhsTyVSWh8lbhIbchA8YxhEXxsvahV0TCcgcBJuTiZyTCZ0Syh1SybZylpjAAAAEHRSTlNNt3BYYJOneWyD+pyzxsuRTV8ODgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAR5JREFUeJzVkqFKBFEUhr8ZZ5ZdRFnZFVm2yLUZZLQYdYIaLGtzTU4S2wgL1i1qdYNbbBoE0SSCgkGw+QIWn0B8ApPce8+5m2wavGH45oe5/zl8A394xnoBl1eVqsVwRvC4VZSCeUZ66ihpQFfSbaDuKO1DJLfWgQeHi8B433/WAY4crtkW+wo0gKajKINIpsg3pobS1jxo7Utbcn+rA2/uvIWB+Qw0+Txa7j3QxChduZ7V3b8uQrpk5jQ1JuMfnjLQSaAqgzvBrW5b1kqnIfdYKUm8PPbEIF6i1SpmnUyv08pUnbuO7bPi73KFPj2zf46jWgfaA2nrFY/ats6VDnz+eihUe+IyzD4fLMQ/pDfK8ceLpgsY1Rsbo2mA3z7fGUIsfwCqwQsAAAAASUVORK5CYII=",
+       "w": 21,
+       "h": 21
+      }
+     }
+    },
+    {
+     "title": "016 Restore and create wood pasture and parkland",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/016_Restore_and_create_wood_pasture_and_parkland_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(133,98,12,0.639)",
+      "width": 0.667,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqBAMAAAA37dRoAAAAElBMVEU10JPf+O3///8eyoUeyoUQx37EKp/uAAAABXRSTlOvSULZ2+TlNeUAAAAJcEhZcwAACxMAAAsTAQCanBgAAAA7SURBVHicY1DCBhgUmRmVBAyEUCkGhdAAJdZQJlSKQSU0RMk11AmVwqFWEau52N2gNOqy0TBjHcHpDACNH4SvKeqjfAAAAABJRU5ErkJggg==",
+       "w": 20.964,
+       "h": 20.964
+      }
+     }
+    },
+    {
+     "title": "017 Traditional orchard management restoration and creation",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/017_Traditional_orchard_management_restoration_and_creation_v3_44/FeatureServer/0",
+     "style": {
+      "fill": "rgba(235,41,7,0.902)",
+      "stroke": "rgba(235,41,7,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "018 Manage improve and create ponds for wildlife",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/018_Manage_improve_and_create_ponds_for_wildlife_v3_4_simp2m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(18,12,196,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEUG45sNcwvtE+GWAAAAAXRSTlNK1u9w6AAAAAlwSFlzAAALEwAACxMBAJqcGAAAAn5JREFUeJytmFmWwyAMBHWFuv9l52ViYhAtGZD7I4lZCm0omTHDBv0/cr13Q9OaaJptgLWBcZdbSZuWYKoAkzsJ7JXDnAMYxoLohcdN6w8AdmdOOODP6g9wGAqAVIvLKgB8xn4DvbEDp3vmBcBDRixOs0wu5wAnYeOeWAcgysYzhjK63eQNQFDa665TBTi5wmhp67NLegYnAIIgzuig6VIFPPWXQWEEOAUwTfUV1GDiS0dfLvYBFhosdwSiCvhIWjnpri7eBCA+626ZYAsA2ovL3lzkrs9PN40jALll4jEaPwX8a2yVP3UdxA29DrjkG5dmtCBGPwvZBjCtkJUTuGllADlIuvou4COxQMW3O+HDzTsaW4Am31LdRPRYBDC+D5Ec7mvUVqgCvtLVFQxeh+Q/+dgECCtHurznkzgE4F9Jd0aJ4BBA5o1yza+gCngOotqYHssRAPVwh2z8FruPCEpxE0C0VxmsHKMKSPTQet4DMJj6+8MmaCHCIUoAlr0Z29tmOC0GrNRxvzhsNFQBSnp6YeMeAG94S44zP/w2pgr4KndKV18Q3ENA0233Xaerd+8UwP2erZRVPPCPARZ0taSf5SngACA0Mf01exLbAKZmFi+XME4BZAaNCy5PXGypAkz44h/CrEXB2AWYn11LdtIN2AZYn8bfrCrlOHWcAniwbDd+tg2wjOF6+mg/7wG0VnKZrlkG0FvY3xfN0XmkAgglMr2x21YBBFbObUcmmzrgUvSfLeGujgNVwCie+t1SFbMKIOdcke4jttwAWQPYXMnple2D2C2rAda1v8MptOin5kByoXVmzwHWBUQ3j+8nl0p9y08ByYUO4/5QjeuAP81zOLdj+KmpAAAAAElFTkSuQmCC",
+       "w": 64,
+       "h": 64
+      }
+     }
+    },
+    {
+     "title": "019 Manage lakes for biodiversity",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/019_Manage_lakes_for_biodiversity_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(0,174,239,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 128,
+       "h": 128
+      }
+     }
+    },
+    {
+     "title": "020 River re-naturalisation",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/020_River_re_naturalisation_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(22,112,240,0.749)",
+      "stroke": "rgba(22,112,240,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "021 Remove in-stream barriers",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/021_Remove_in_stream_barriers_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(252,28,54,0.961)",
+      "stroke": "rgba(0,0,0,0)",
+      "width": 1
+     },
+     "popup": {
+      "title": "021 Remove in_stream barriers v3",
+      "fields": [
+       {
+        "name": "obstacle_t",
+        "label": "obstacle_t"
+       },
+       {
+        "name": "origin",
+        "label": "origin"
+       }
+      ]
+     }
+    },
+    {
+     "title": "023 Safeguard tufa and headwater springs",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/023_Safeguard_tufa_and_headwater_springs_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(213,221,232,0.749)",
+      "stroke": "rgba(22,112,240,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "025 Manage wetland and floodplain mosaic",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/025_Manage_wetland_and_floodplain_mosaic_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(12,154,194,0.42)",
+      "stroke": "rgba(15,41,212,0.529)",
+      "width": 1
+     }
+    },
+    {
+     "title": "026 Restore and create wetland and floodplain wetland mosaic",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/026_Restore_and_create_wetland_and_floodplain_wetland_mosaic_v3_42/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(30,52,250,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "027 Manage and restore fens mires and lowland peatland sites",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/027_Manage_and_restore_fens_mires_and_lowland_peatland_sites_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(223,61,235,0.749)",
+      "stroke": "rgba(124,46,232,0.8)",
+      "width": 1
+     }
+    },
+    {
+     "title": "028 Protect and manage saltmarsh and mudflats",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/028_Protect_and_manage_saltmarsh_and_mudflats_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(241,156,247,0.749)",
+      "stroke": "rgba(223,61,235,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "029 Restore and create saltmarsh",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/029_Restore_and_create_saltmarsh_v3_1/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(212,115,245,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEXScvPjngCpNsdgAAAAAXRSTlNFRlBteQAAAAlwSFlzAAALEwAACxMBAJqcGAAAAn5JREFUeJytmFmWwyAMBHWFuv9l52ViYhAtGZD7I4lZCm0omTHDBv0/cr13Q9OaaJptgLWBcZdbSZuWYKoAkzsJ7JXDnAMYxoLohcdN6w8AdmdOOODP6g9wGAqAVIvLKgB8xn4DvbEDp3vmBcBDRixOs0wu5wAnYeOeWAcgysYzhjK63eQNQFDa665TBTi5wmhp67NLegYnAIIgzuig6VIFPPWXQWEEOAUwTfUV1GDiS0dfLvYBFhosdwSiCvhIWjnpri7eBCA+626ZYAsA2ovL3lzkrs9PN40jALll4jEaPwX8a2yVP3UdxA29DrjkG5dmtCBGPwvZBjCtkJUTuGllADlIuvou4COxQMW3O+HDzTsaW4Am31LdRPRYBDC+D5Ec7mvUVqgCvtLVFQxeh+Q/+dgECCtHurznkzgE4F9Jd0aJ4BBA5o1yza+gCngOotqYHssRAPVwh2z8FruPCEpxE0C0VxmsHKMKSPTQet4DMJj6+8MmaCHCIUoAlr0Z29tmOC0GrNRxvzhsNFQBSnp6YeMeAG94S44zP/w2pgr4KndKV18Q3ENA0233Xaerd+8UwP2erZRVPPCPARZ0taSf5SngACA0Mf01exLbAKZmFi+XME4BZAaNCy5PXGypAkz44h/CrEXB2AWYn11LdtIN2AZYn8bfrCrlOHWcAniwbDd+tg2wjOF6+mg/7wG0VnKZrlkG0FvY3xfN0XmkAgglMr2x21YBBFbObUcmmzrgUvSfLeGujgNVwCie+t1SFbMKIOdcke4jttwAWQPYXMnple2D2C2rAda1v8MptOin5kByoXVmzwHWBUQ3j+8nl0p9y08ByYUO4/5QjeuAP81zOLdj+KmpAAAAAElFTkSuQmCC",
+       "w": 64,
+       "h": 64
+      }
+     }
+    },
+    {
+     "title": "072 Increase resilience of Wood Warbler population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/072_Increase_resilience_of_Wood_Warbler_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(242,197,61,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     }
+    },
+    {
+     "title": "081 Beaver reintroduction and habitat creation",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/081_Beaver_reintroduction_and_habitat_creation/FeatureServer/0",
+     "style": {
+      "fill": "rgba(107,53,14,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "084 Strengthen White-clawed Crayfish population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/084_Strengthen_White_clawed_Crayfish_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "085 Strengthen Scarce Blue-tailed Damselfly population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/085_Strengthen_Scarce_Blue_tailed_Damselfly_population_v2_2/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,205,190,0.749)",
+      "stroke": "rgba(26,158,214,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "087 Strengthen Rugged Oil Beetle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/087_Strengthen_Rugged_Oil_Beetle_population_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(128,19,237,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "088 Strengthen Hairy Click Beetle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/088_Strengthen_Hairy_Click_Beetle_population_v3_1/FeatureServer/0",
+     "style": {
+      "fill": "rgba(250,42,226,0.851)",
+      "stroke": "rgba(111,19,148,0.831)",
+      "width": 1
+     }
+    },
+    {
+     "title": "089 Strengthen Large Blue population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/089_Strengthen_Large_Blue_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(106,223,230,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "090 Strengthen Duke of Burgundy population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/090_Strengthen_Duke_of_Burgundy_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(242,201,15,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEVMaXHjngDeOmhwAAAAAXRSTlMAQObYZgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAn5JREFUeJytmFmWwyAMBHWFuv9l52ViYhAtGZD7I4lZCm0omTHDBv0/cr13Q9OaaJptgLWBcZdbSZuWYKoAkzsJ7JXDnAMYxoLohcdN6w8AdmdOOODP6g9wGAqAVIvLKgB8xn4DvbEDp3vmBcBDRixOs0wu5wAnYeOeWAcgysYzhjK63eQNQFDa665TBTi5wmhp67NLegYnAIIgzuig6VIFPPWXQWEEOAUwTfUV1GDiS0dfLvYBFhosdwSiCvhIWjnpri7eBCA+626ZYAsA2ovL3lzkrs9PN40jALll4jEaPwX8a2yVP3UdxA29DrjkG5dmtCBGPwvZBjCtkJUTuGllADlIuvou4COxQMW3O+HDzTsaW4Am31LdRPRYBDC+D5Ec7mvUVqgCvtLVFQxeh+Q/+dgECCtHurznkzgE4F9Jd0aJ4BBA5o1yza+gCngOotqYHssRAPVwh2z8FruPCEpxE0C0VxmsHKMKSPTQet4DMJj6+8MmaCHCIUoAlr0Z29tmOC0GrNRxvzhsNFQBSnp6YeMeAG94S44zP/w2pgr4KndKV18Q3ENA0233Xaerd+8UwP2erZRVPPCPARZ0taSf5SngACA0Mf01exLbAKZmFi+XME4BZAaNCy5PXGypAkz44h/CrEXB2AWYn11LdtIN2AZYn8bfrCrlOHWcAniwbDd+tg2wjOF6+mg/7wG0VnKZrlkG0FvY3xfN0XmkAgglMr2x21YBBFbObUcmmzrgUvSfLeGujgNVwCie+t1SFbMKIOdcke4jttwAWQPYXMnple2D2C2rAda1v8MptOin5kByoXVmzwHWBUQ3j+8nl0p9y08ByYUO4/5QjeuAP81zOLdj+KmpAAAAAElFTkSuQmCC",
+       "w": 64,
+       "h": 64
+      }
+     }
+    },
+    {
+     "title": "091 Strengthen Wood White population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/091_Strengthen_Wood_White_population_v3_4_cleaned/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(204,14,195,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUBAMAAACHEh3nAAAAMFBMVEX2lPT3nvb4qPf4svf+9f76uvj6y/r6wvj81/v70fv95Pz83fz96f397v39+v3///+gSUilAAAAD3RSTlOUmqGo76+8tsrD19De5vnbJe/EAAAACXBIWXMAAAsTAAALEwEAmpwYAAALgUlEQVR4nLVafZRVVRX/vffmvTdvPuQ9DUjDeE4SphRPhg8hckYdqdDioYyoaQxGE6HFo0hwtYrxIyIFGRWtsZYOOVHNShzLZeZUQBa0VqxmKpa1NJLsy9WqMUCy0prW/jjnnvvxZgZ97D/uuffcc/e995x99v6d3z7AQDf8Mu5lOj7YjOqXnNrJxwLNADzX57+uoKo5BVTv5bOafcC3ikh/gi6mFpH4FNf+hG+m1wD4fmnaHiT2Z4G6pwAsLYiKGzqstvpXuKj6N/BiW/DVJ/3TO1/U0XQEyeGs+XSVXYP2tHpHrD0L1H4NeLJoKicsB3BjgWtxhVTfXjp7OxK9WaDmIW2W+AiwyvsqID6s3+rJ9KP0GZ1lOtSK06E5PsaHSFUsB+SyXADv+AOA93fGsnSxs882dSSXBar/zqf0zHDJu1X7X+CR3aj7j9N82WFzlnEHNDiCNa9WVFVrFqf/ii4+1o345cCsAhKXAz/oBFLPABhfrP6NtI63cqPMs8CWDlDtrDzfeLgEfsZa39bm4Au1R+mFRrY2R3y6GRsAb/o2HT/tVQD4cglIf49PU4+jS17Pjaj2+jaqNXKHNaAxiNuhI8jJWSDWIOdachHnLzmZjy1FIH4G0MCWYaUhy7X2GbI+Mzg8J4DU/4yJOnOi/hWaOD5Vz/Wh6l96nh6uqKq35IFYI4CZF3K5pJmKns7EudSC7orEZwCNeSCzELitD7Xv4ZuJGQC2dasKI01HuNjwD31hGakN27HjGUTOupmL8/gnVpaA5EZza5Mz2dMbgfUlpD/vVa0Peabyk36MxoBT6JWN3N++H0ZqoemrliKo6xqz1Jgaec/E+RHpWKw+ZP2VjiAiumHyMW6kXpQ6NDZctJ+urrZiqlqKbNANYgzG6sm8695rrZ1+hIyd5wA1kmfovfIIG73Xo2oMrIpeaK1vrNJlbfDUu7h4Z5/Wpu6VSU8+4Hoa7lg/tVV/gcQTxqmU9Qxioo4rIn81QGFCOpRM1D+7HH+VXIxYqxhDK3Cta7rkIMlfbiG7jR/MY/zizLNo5a/7LYC3/1IaJS/zDU7kCAaliTq0fNytoKpYlmLcnYM21KX+SMf6FyJUxehdOeCkvwD4eYeJgxItjThhgnt0ZGMY97I/lpD0mkk/u8ToYFUnEG/H7W1If4iq521PfZPK0x5CrDePs7fr264TRGEwAzVyJj0hGXJFPn+17LAEr8l24oRl1yBbzH76qrggqX0AviI+d7P07NL8/D2Zn9LZpKcQ25/HtD2IrQuquqED0igyhqs41mdl5GGuoCoWA+jGIhvUyUw/isSwncWVVVXNsHbiGulRRqwk6Z85bSZJ7bQ9XEylcV+XlWfc1yusVbGINQpsN0UZg5W3tlXv8MxNEGt7fnYJ6W8YY2zPs4m2Z8lE4+320dklfmZ2CckPG98uMdy4IuqGB5udmSp2HJ7zuk5QE83h4/zQ72hq/s2oGio+wLU5oOrPwJCoGirQvE0Oiaoc8EAzT+c7d6P2r6NFy5BdNR3xz3lXKqiqlb42/YxxruJ6vbv5d/1Czk5n7Ivxi7m4dpBRbrmJIy9UzxAC25OPlY0lPklSIDrnUcS7KEyl79Xa+2wtKEzFuuzQcYQD5rZRo48WkLknpJLH2UAnY6IE6KIXQmIMizqNb5dYzlE72ULHmkvkMnOpqZUH4y0FAbs2wq8YpEYH2lD1bvhN1BH1otEj+GJb5AhWUFVLkWEXIda6BXSypNmBs43ZmRfQDz7WgRoCNg5G88M6kmCYCI7zssPU7QPdAfcRJYRYUwJRM5/zYC39AV+edTMSmwjHUqOVRYG1QPWt3OaNtyQ34ktFcxn0V/YjwyF1kXUf6tSmH/UZA7QbvP+XomaBQbv2Zk+bLAGAqou5Q8+8KLUQP25DvRiDI+7CJDSCmZFWqaisqhaD/rbtFgumNU4DeqTzG7JL2BiwlmsZ+3oWE1jTWWMwSCawxhFjgNhxYCEUCWtj/fmrFH+9jf/ppiIy39VL8gxz9U9PvQvx/iw3sij3jiKqvzMS+1EWXyU1TNglgGsMglgV1ioNANQ8rWBXFCyGsgGJg6rqYGFKkRiEh0uo+/UoI+jG8MnHwnOe/FU5ed2q3vwnLs5/nmPbZw9RQYiVLz/4e3AcjDGe1R/+YbdgXz+aDcGBsDGEI9wju6P8VW9BIKpyXwQh6HhjAdVft5fteeLL+LZlxgx0iBMzNkpIDRhDvcfi+cTrUIa1RhSxxrmo3edAp6klh1tkDZ+k48Q1iBOLeDwjuFonjhWJcMJrnDhViyIjjm8E497a2d9I8VVFVV3DRKVhXjGf8cfSAmq5gyeWkNi/joxhL42CYl/biLHvnKKOQqAbrCvykUDwxxLPX/mw79V+tzrPsKliokhdl+jlyx0RjSYsF+w7NnE55JCERlBZWo+QzdnlaC5LsNbOY1dyhtJ1V6mWMHPsivxHYjivRMpAmEP2TWf76ZVStaUDicvU1zoOeUqRLrNTxEZmqal4bC03+ky3+nLhGcrz3xGy1bK1LPrp5i7TLQ4nI8HLXtJHEqwFEve5bC1j3w/Q1/VnryrZRpHR0htnhbUZX6AP0oYG+7L4Yjhw5kX6TWcorE29z1VVcwnHeSaubuv2sO9rMtHYcZNcx6Nq7SBSl8ppgnE7EXQFZSC3dTO5+Jh1QYR9D0g8aMyu2M1srZXVh4IcssMIhky0yk32BEPqeR1IfgG4sg2Ib1JVm8hWiK1VInZ9ydQS9iUozGztlZ36jIW1CCcUoiTuwh1rDGyi/g5dYf5BmVcuHLAfn0FrHCvEbGv/5hEBa+HD0QaLRnjRMcrrULXWdFL9AqClZNIN/uUatFqnhOB2xb4ktQt9YSI6qRe9DB9nCDoVCV5zO2XBi9Q9QFfBELEq5zwadB/xflp23s3Y17K1yS9Go3vXQcoyfMBxai6dFGRrlRxwLomIBafAIOTAFnWbRA4wrGWU67G1o4kvWsJlEAIJUJxAVec/z8wNwVqhdyR7ycwNS84JeFIKB6TY1xF/rsCb9C7eCYhppBTJ/WacJyxnqKo4VqmwVR3Ccl3tmZDJ8MZ6C4YvEyg8SvLWpDlWe3DH5J3dNIfI5k4kGRx5IrCWoRMluunymm6hdCeusdnwGCNi5RYFX4VnagDdu8GrqQxtaDq0gqoQTQKNWXa56YwKqoqtyxIRSz0qiJU2IXCPzmd6drMzY71NCMCkH9FxTjCR45ioCI9zGc8wznG1VnR/AYiIJeub120WVWx98ziDcL/JLzgmSnLaV5nDVRkN0BmpL+PbHXy1s8/MW0+VbwGqd+tekB0KnKlhkSIxlHdAb9QLI6fzog4nAMjECYxgBVUlNPnlCsFa3/4Ckll5BrCcPlOil2RKgXNsI0tUmiNSbPBiIpbiUpfC2q68wFqTRbwplE1USpfykVw+7qZlAxlXn/UNhCxGkUwA9TULETvzQmZrCdZSWlZgraZle/q87QaycUEpXc7djk38OweMBBNjFVfVUnQYSE96Ok1i3aCw+AwQA8mUrnK5ZocCbUJItvAKO8JEvSyif3sSQuyHt5owbO3KokGsDFG9TQjVtyY2mWe0EYvWGuzrNXLmRCiG+5YvQfcRQAMk2g0HSgLohMIWWJtscfZtiJxSQJqWPIlzqUNHEZnO5TZNbQgtzyqtam1kbDEZiyUX8FX2DRfTIo4oXZoScrenQ/bloCwJVCaPk3lJlhxhTsaKwlpvLauw1rK1iX66upsWvETpmvXvE+wvvD1MIvpCs8IOZMPHYgw1rzqw1ln3C6yteVrvJg+G9IwvGuzL+71kp8Jrkw1lc14VUrUzOAy8v8AkJIOUropESaF0T8h2yiuKLhH7ZFHJW03eKj0LqQ1sXKSsMMmqE7Odci/zsrrJU2Ui7epcmpdNnnPk/YFNniS0E9TZ5Fmh7ZSVU/V/KYp9k0w9RYkAAAAASUVORK5CYII=",
+       "w": 74,
+       "h": 74
+      }
+     }
+    },
+    {
+     "title": "092 Strengthen Lead Belle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/092_Strengthen_Lead_Belle_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(245,245,61,0.902)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "093 Strengthen Phyllonorycter sagitella population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/093_Strengthen_Phyllonorycter_sagitella_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(237,68,17,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "094 Maintain Chalk Carpet population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/094_Maintain_Chalk_Carpet_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(237,68,17,0.749)",
+      "stroke": "rgba(223,95,237,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "095 Strengthen Lauria sempronii snail population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/095_Strengthen_Lauria_sempronii_snail_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(223,95,237,0.749)",
+      "stroke": "rgba(237,68,17,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "096 Strengthen Juniper population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/096_Strengthen_Juniper_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(23,122,12,0.749)",
+      "stroke": "rgba(15,125,86,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "103 Pearl-bordered Fritillary and Small Pearl-bordered Fritillary",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/103_Pearl_bordered_Fritillary_and_Small_Pearl_bordered_Fritillary_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(253,126,8,1)",
+      "width": 0.667,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAtBAMAAAAw1AReAAAAMFBMVEVzTQezgQjqqwTwsgS8iQfprATdogaygQjoqASGXAeodQWteATdoQaUagXNlgXyswXFnTDUAAAAD3RSTlMhPazoQbF5OZ0kMjV7K1g4oLtlAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAiElEQVR4nGNgwAaepeUy8KalPWDgS0u7wHAtLY+BgUH//0cGxv//FRiY/v8XYJD//2kAxY6GRjFwhYYeYOAJDV3AsDQ0hoF4sMXFk4HTxWUDA7eLywSGKS7eg8xvzcbmDOzGxg0MHMbGBQzFxhYMlIFmLObpDyL/bsESH8QCbOlgMPkNWz7CBACiwhPITJfSxgAAAABJRU5ErkJggg==",
+       "w": 19.2,
+       "h": 22.4
+      }
+     }
+    },
+    {
+     "title": "109 Fly Orchid and White Helleborine",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/109_Fly_Orchid_and_White_Helleborine_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(247,60,22,0.749)",
+      "stroke": "rgba(150,14,119,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "110 Wye Valley bryophytes and distinctive species",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/110_Wye_Valley_bryophytes_and_distinctive_species/FeatureServer/0",
+     "style": {
+      "fill": "rgba(136,242,107,0.749)",
+      "stroke": "rgba(10,171,29,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "111 Moths dependent on Small- and Large-leaved Lime",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/111_Moths_dependent_on_Small__and_Large_leaved_Lime/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(10,171,29,1)",
+      "width": 0.667,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkBAMAAAATLoWrAAAAD1BMVEVMaXEKqh0IpxoMpRkJqhzbjpSvAAAABXRSTlMAex0UzjjZKe0AAAAJcEhZcwAACxMAAAsTAQCanBgAAAArSURBVHicYzDGAAwmxs5oiAGLKgUlJjTEICDIiIawqTIetdFkNFSZSE85ADlyWtmv1h1GAAAAAElFTkSuQmCC",
+       "w": 18,
+       "h": 18
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Other Potential Measures",
+   "layers": [
+    {
+     "title": "011 Establish new woodland and tree cover",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/011_Establish_new_woodland_and_tree_cover_v3_4_simp4m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(16,199,126,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     }
+    },
+    {
+     "title": "022 Improve ecological condition of rivers",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/022_Improve_ecological_condition_of_rivers_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(88,242,22,0.851)",
+      "stroke": "rgba(167,242,230,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "024 Natural flood management",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/024_Natural_flood_management_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "045 Field margins, hedgerows, buffer strips, ponds, trees and sustainable farming and forestry",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/045_Field_margins_hedgerows_buffer_strips_etc_v3_5_simp4m/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(156,116,8,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkBAMAAAATLoWrAAAAMFBMVEW/9CSnmg+pohG74iCmlhConRCzxxq31B2vuxellA6rqRSsrRStsxWjjw2kkg2iiwx9/95fAAAAEHRSTlMwcGQ2dmpDPEt7XFdRhYCRXCf8kQAAAAlwSFlzAAALEwAACxMBAJqcGAAAApVJREFUeJwFwV1IEwEAB/D/7bbb7SO7uVxOV5yL1UKNQ4doKlx+RDoZ86MwRbv5AYoEN92mRdnSlZQvujLRTKeS+KAyTSzKh80SwodYSWJWZOWK3nwpfFDo94My4OqDyi5JgCRAF0NJ+QGfRTsi5Yn4NBkjaSQt0jiYVTuZPhW/isrpbVQohr4J0FubezfwZhcvI+Ugwv4Ig7cgl4FM62zinWFFchXB2yHX0Ykgdxx+BkTupJ8O7UHpIKpdM+PgQYwu0mI9NQ/UODg30z2wDun5Oel2XKgQUEag4BSvliiv2lTEFPCA88QXg0RQHjXIGCIlAE85ULk1No7YkLROtUuzciDXhLQYthvEtHQl8xSQFLSc1KDn6tp3yC6Q3qoEYE6cYjiMaveryWecW/B9bGAO5UU7OJThAS3twrQOjh8pw7e0XX2A2uis2gTxk5zrkQw6swpCaG4vUUza9Q7xShhoO+cYFEHykDi5xX1uSErmqY/cbBXgioCqBQ506bXpJohdrAaF8Xlw50yW5UPjjQUsTCmGjVHaFk4OkgJ5pk4pyMVNgAWOZ9fcLwm2zKf+4xdoBrK/Hi4947BlyPAwY+s2r48DGvMLGNuLs6T3axLFQvQMJKIjRDC2EYinVzniuqqC+1wGuQGQjdke6S1A/FIxb18DVYrnjvyLv6HPWZ9hm7QCAB0RplxeoLo35V5Gce+7ANpTJ8zqJEiCK7gwJdf73gfxJJmH2lrfygQQY8eNWaENT5X717xyffbjkJuQiM5J82U4osY9O2o8B+YFk5HRbn3SoMG63tKpU8USnUrbsjjRtAuQrqzXWUXHhtouCZV3QQkRQG1FP6faID/IoyYNiNR+FoSOKhIpv7yI/PPLCJr1sf8BddPGyvvdUygAAAAASUVORK5CYII=",
+       "w": 17.813,
+       "h": 17.813
+      }
+     }
+    },
+    {
+     "title": "057 Urban green spaces, blue spaces and wildlife corridors",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/057_Urban_green_spaces_blue_spaces_and_wildlife_corridors_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(88,242,22,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "058 Biodiversity in settlements and gardens",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/058_Biodiversity_in_settlements_and_gardens_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(43,117,12,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     }
+    },
+    {
+     "title": "059  New developments and green and blue infrastructure",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/059_New_developments_and_green_and_blue_infrastructure_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(227,158,0,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAA2BAMAAAB+a3fuAAAAMFBMVEVMaXHknwDlnQDhngDvngDjngDlngDjnQDjngDjnQDkngDjnQDjngDjnQDknQDinQBTREL2AAAAEHRSTlMAGw0IAxMtJT1FNU9aZn5xo7KSmAAAAAlwSFlzAAALEwAACxMBAJqcGAAABFNJREFUeJwtlN1vFFUYxn9nvmdnd3so5SuCmXbbEgTDtKBFFDJlS7gw6EBDNFTDWAmfN0OolgAmAzGV3o2KlsvRiEaJcQGBhKuhSrhdROLtJhCvN8AfYM7Uq5P3Pe8553mf5zkv68yAhvByq3hGAzfdPSBomF30CPBWsrAXWGbEC3rCpl9qzIE13oIMD2cg/56j+p1Ey9wQQEu9gIukP7KmMhpPb2RRnIuojGc3przJnLeYhv2MqNJx+hA7QZd9IyJQMazjiR50ttRHr/AZOv9sZnCXtrv7wPDr6kgl5TgfMgO2Ch+vrUoQBYjEgVTlbg5TtWW6ylGpSmBL7sWuFWdQOPIg2DKbdUXi4gSWJAYz4jixaLSrBwq63IcXTr5DXXWlbtAZNTCItAmfaH6yE0bNraYXI+H8pB7VR6qJ1h9qvhyAu2a3pxH10eYwC2aLTRhHrkWVuH2iom5DtG4BX9tJS0V6VibxROz9n/KkkLkTw6JqNeYEpqwImQPWrdFuT2T6/7b6uF3X/M6A4uNkz/riISUowycM9Se+oQXhvKH7Tw2DUCnyqJJ+VJyGmUoaO3kMVka/PSZ8RKynFHyzjRtqpZg1Mi6v9jZWEu4len6Bs2zHmMvvt75klZHy+RLipCrppR+8xIxOy+Wv8phvcX495MUEWtik06xv0ZtPw6BZH5gYNBrm89FdekgH+zxKPxFUss5JuGRbmY0YMX2gpvSrhO5qlEbbVVx7r/qBk8BR7Dj71N2AayuutsH7/L6yxNJegZDs43VPmtLiOm6yXonaBqURdKiH5k7F1SRaQE26qcrrvtaFUQ6ZgZO9zGRnvq77Ztfc036IXSpzTOnBijbXFf0pYq1CSWUyJcMdj92D32ml4eCylWBJpqxGrnrYnTjDaDEiuzHFD2do25EyvKO8y6USU88W2TdSlUOcKuoYgW+EfhN/wt91e6uvo4e+/k7zgRHoWK3n/XShy19rMQsSb6YrgnMkokSzWnHFKSMlZboA3Ej5PMHO4cLbtmTWUHivcgR+0pTLvkKTj+i16AnVfzILONDDCv1MvoPTQGSEoWGG4TN90PDrwbzJXbTAnCj/p5N1rvFvq++1mhxSjma/OCnCn2HKXmIHFl8iP2OFy2rM1aj6fAzOVOnucWXkFm4wu0SbmV5UR6y8fQwzWbRyU+GrMUcl1hI1C9B8OVQP6dN8Qz4o30PzO4BRS9QVhlUQ1STh5urhDnXY0x5Ek5YZxfuID+ht9LIOO6AX7mPnVSsuzlIc4SBadhV4xZ1ML6iawi0dw0ZuDn8B0286chg9R2RVEjHavvOuG48xQ28X9ij+X1BrSBsjwN+q6YFV6E/D/r+bRqBXWv4bqjmsVt+IaEob5fnE/W2sqMMnbRGyHPhjjTfUqobqXWVYNcb+VJzdYkMZWonIb5ar2ou1pZEx5kkW9opISw6zgIjKmazHCEWfuZOGULNL7zREm3KWQ08j4j+rDBupR+G3eQAAAABJRU5ErkJggg==",
+       "w": 27,
+       "h": 27
+      }
+     }
+    },
+    {
+     "title": "060 Green bridges and wildlife crossings",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/060_Green_bridges_and_wildlife_crossings_v3_1/FeatureServer/0",
+     "style": {
+      "fill": "rgba(162,205,76,0.749)",
+      "stroke": "rgba(10,112,37,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "071 Strengthen breeding Curlew population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/071_Strengthen_breeding_Curlew_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(109,187,67,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 35.625,
+       "h": 35.625
+      }
+     }
+    },
+    {
+     "title": "076 Greater Horseshoe Bat flightlines",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/076_Greater_Horseshoe_Bat_flightlines/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(83,110,81,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAATBAMAAACAfiv/AAAAGFBMVEVMaXGbm5ucnJybm5ucnJybm5ucnJycnJzNOwS9AAAAB3RSTlMA/v1kamd/0Vq5sgAAAAlwSFlzAAALEwAACxMBAJqcGAAAADZJREFUeJxjEGGAACN1hgAIi1W8ECrGYFQIk2ZWF3GAC8JYzOow6YEQZBAXhTJYGQqhbmdgAwCoaQshgAEZ0wAAAABJRU5ErkJggg==",
+       "w": 9.428,
+       "h": 9.428
+      }
+     }
+    },
+    {
+     "title": "077 Strengthen Lesser Horseshoe Bat population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/077_Strengthen_Lesser_Horseshoe_Bat_population_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(79,76,57,0.38)",
+      "stroke": "rgba(0,0,0,0.549)",
+      "width": 1
+     }
+    },
+    {
+     "title": "078 Strengthen Western Barbastelle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/078_Strengthen_Western_Barbastelle_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(0,0,0,0)",
+      "width": 0,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPBAMAAADJ+Ih5AAAAMFBMVEVMaXHL2DtSbVBUblHM2jnL1zpTblFTblCfsUKAlkiesEPM2TvL2DtTblGCmEiQo0bkDBuvAAAAC3RSTlMA/v1hYWj+aKD+pkhn8gUAAAAJcEhZcwAACxMAAAsTAQCanBgAAABuSURBVHicY9gYwMDAwGA5h0FahIGBgVn3JoMjSMjoWjoDi7QoA7NuegEDSMjoWgEDAwOLtIRuOkgDg+OeZyABBgaO06fANIPRG4hZzLoZ0qJggWsFYLOYdcFmBYAEQGaJMsxVBpu1keGTAdgsaQAbkRq5HDp/agAAAABJRU5ErkJggg==",
+       "w": 7.542,
+       "h": 7.542
+      }
+     }
+    },
+    {
+     "title": "080 Strengthen Soprano Pipistrelle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/080_Strengthen_Soprano_Pipistrelle_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(1,8,18,0.51)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "082 Strengthen Adder population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/082_Strengthen_Adder_population_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(0,0,0,0)",
+      "width": 0,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAElBMVEVqUSRqUiVrUiVrUSVrUSRqUSW5cpIsAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR4nGNQUkaFDApOqJBBQAkVMhipGinCoZKRMsOoGYrDNTwA9RlLObb25R0AAAAASUVORK5CYII=",
+       "w": 16,
+       "h": 16
+      }
+     }
+    },
+    {
+     "title": "083 Strengthen Great Crested Newt population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/083_Strengthen_Great_Crested_Newt_population/FeatureServer/0",
+     "style": {
+      "fill": "rgba(205,202,76,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "086 Strengthen Violet Click Beetle population",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/086_Strengthen_Violet_Click_Beetle_population_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(128,19,237,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     }
+    },
+    {
+     "title": "106 Rare arable plants and soil fauna flora and fungi",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/106_Rare_arable_plants_and_soil_fauna_flora_and_fungi_v2_6/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(104,115,98,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     }
+    },
+    {
+     "title": "108 Veteran Ash pollards",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/108_Veteran_Ash_pollards_v3_1/FeatureServer/0",
+     "style": {
+      "fill": "rgba(28,28,24,0.749)",
+      "stroke": "rgba(193,245,39,1)",
+      "width": 0.251
+     }
+    },
+    {
+     "title": "112 Strengthen Severn Estuary and Floodplain waterbird populations",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/112_Strengthen_Severn_Estuary_and_Floodplain_waterbird_populations/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(28,159,235,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAKlBMVEVMaXEcn+ocnusime4cm+kfn+ccn+ocn+scoOobn+obn+sbn+scquIbnuoRrrMbAAAADnRSTlMAiDUPJCCYsz6LnZsJJbqgELcAAAAJcEhZcwAACxMAAAsTAQCanBgAAABoSURBVHicY0hgYGBzYGBgwUUzLGVgiGJgYMBJM9xmYNjLYCiMk2bgbOCYwFOkfgAXzYBPkrOBYwIDPuNvg2h8DlwKovF5MYGBgY1hNBxYRsOBYTQ9MIzmi4TR8oFttJxkGK0vGAjXmwDDVYLQOie1XQAAAABJRU5ErkJggg==",
+       "w": 32,
+       "h": 32
+      }
+     }
+    },
+    {
+     "title": "113 Strengthen River Severn fish populations",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/113_Strengthen_River_Severn_fish_populations_v3_4/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(0,174,239,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 34,
+       "h": 34
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Nature Recovery Network",
+   "layers": [
+    {
+     "title": "Core open habitats",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Core_open_habitats/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(242,7,39,0.8)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     },
+     "popup": {
+      "title": "Core open habitats",
+      "fields": [
+       {
+        "name": "RasterVal",
+        "label": "RasterVal"
+       },
+       {
+        "name": "Shape__Area",
+        "label": "Shape__Area"
+       },
+       {
+        "name": "Shape__Length",
+        "label": "Shape__Length"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Core  woodland habitats",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Core_woodland_habitats/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(255,13,65,0.8)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwBAMAAAClLOS0AAAAMFBMVEXD9Vq27lSK1UKp5k+b3kgblhR6zDxbui8fmBYzox5rwzUrnxs7qCIkmxhOsylErSVN1/x/AAAAEHRSTlNman1vdd+Fmtm/j8i20aStdbVw1AAAAAlwSFlzAAALEwAACxMBAJqcGAAABFZJREFUeJwV0n9MlHUAx/HP93menvMerrsvHqCixnNi0YbhI7QIkXpiiD8Q/2B7BJLgEXcjIOBQQSdRLDiB85QbeIgj4RkKNa+UGSaYnAfCEJ1IijHxBzCDpK3hqllaafO/9x+vP9/ACf7pdRu2PpfmwRULw1c0BLszORmG6vXbQNCRrI4g+aw1BSyKNmp+Pnwt3RDGZuqhG6XyMI4CJY0wVm0WMcmla3L0eDzrQ+IBPkNF8OEEFMs69KNd0z939W/a7923W5oRTUPOxnnj0XIs8AmZupusUhvw2ReGCmO14FimKPznlQjMzr5JJLILYCv0e06dBbj9e8G7EGtJkspdwWDOr/OZpsMD3vgVonAh1oZIn8dUTc05b9vT5KCGOf25c6GioGwHmmwsI3kw2BcmkkfTHCID1Xz1mzGgCiQnoAdmCrx5AKRwbRmSOwXZA5F3K4eOJPK9mqFFZdzKR0feYYEtLShqdx6lpNvsUTnstdYNUbilXDUBeOCnASYH9N9BN/6ydalolu+uhhhHC9m/RZgcQYIUR1eTGRUWLisaSx1FvefGuWtgvfCrjujtfsD+Q5d1AvrOSfM9vNUC/Sj0nV+uuUOTW4jbB4CKENHGb+2eXSQHhNosaGNCDifYwLggSEOguaF4T71BZFwABLrUB8PjjsWqZ6j6OmVF/IkOfCqrQaeONwDwzwHstfUwZREZs0GkJ+P+yElARdzY2g2KDTBtszo7hDuy3VsMMPAN39XWDYRRJvraVLs6eDuLua3GHpz9AciTJADEmt6GYDA5FnB4t77QBnLSUAULyu0pLA224PQLlennVW4AS7d7drNpfWsK1Fcfl6Trt+epvNJP+Ur8ZjnPd4U34LXRRWKzXPZQWlec011BJTiELIuFdSWwPpFJYcc5W3QtzD6RwWUMyoa/srpiOlq+nV54UDM9y9wRU3q1AMZbJofOsUSp5eYPGCoKioXUZcrBhf9+CEN9ThcoV0pBftRPCZmQuFIJZBSmh7kUiUTmzoe4DDbjFD8xAO6qyQUy8ALhyh6Zs6fJAQ1lmFGcy+OVGhntXRwuWX2PLkdYUNJ3hmks0V4Rz5wAvGABq7j2GbBxAggz/4cFEpCPKeai3/26SARRU6vGNCk1ZyMZ4P1W5LVX6k6iibo/mQW1OltkDEpFaiRwb7EKGFPxJLArbsrPBugycTyhUYCYhAgyo/qjXPKKy6WtpETDTl1GCGImwnqbDhudugzAUL2ht6mOnaNLfMBy18WoWvp0V8n32JI7emzFXRp7ibg1AjYqW9xBRDwBmSSSWhiKUmZJujQHjDAfULBi8M+bnFj08kCQLbLwE9gBJEXVQVyc1hofHaGVJ9QRESs/rnwpQqVVx1J4Ef6vj3HxZFVzxh927wrkT23+pY5N+50YD+3P33dlNJdTmm0SWHj97WMrc2thOHR6YgX/lbzTUxPJmtuuA4giZVULwWswA2DLbwVgfU3P9P8M43ga0O/HOQAAAABJRU5ErkJggg==",
+       "w": 24,
+       "h": 24
+      }
+     },
+     "popup": {
+      "title": "Core  woodland habitats",
+      "fields": [
+       {
+        "name": "RasterVal",
+        "label": "RasterVal"
+       },
+       {
+        "name": "Shape__Area",
+        "label": "Shape__Area"
+       },
+       {
+        "name": "Shape__Length",
+        "label": "Shape__Length"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Core wetland habitats",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Core_wetland_habitats/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(250,10,66,0.8)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAAA+BAMAAACB77V3AAAAMFBMVEW08Omm7umY7emP7Oit7+mG6+mg7el76ehm5+hx6OhJ4+dc5ehT5Og+4uc04eco3+Zp1sxvAAAAEHRSTlOZnqOnm6ugr7m0yL7Dz9bemJaSCwAAAAlwSFlzAAALEwAACxMBAJqcGAAABRlJREFUeJw1lduvHVMcxz9rzay57Nl7n4VeqNtQWpeK6YU2KjKcUykSHdSldcmo00TlYByhCMk4B0U9jKI3HnYo4m1E3OJlu5a3TZV424h43U38AfKbfTova9as3/qttb7z/awfW0ghpV3zRzcjxRuRpgAfgSutHlm/9xqgUJzAYv4dHOYrwE7EkOMMuda1i+gU3RW4I3KZBYs4LqMjjZsfDuovPOul3R2gh9er/BRlP4Jp/oNHMD2JbxedhIlJYLvf3xuVwC+AwySoGJ1ryzq6TLpxk/88bWX0Zi7jNL/eEe2byfgNeNjpefEOnR9tZU7abULvgYNEhWPBl75fHwwqoCNbLVSGTpodJFvpuMViL1uuYyfmFol+faD7O/0S1nAHH4DqrTL1U2EVFHxLxzIANsJa9vCJb0MqlqIzuJU7eEyy3qAKdPZ0s0DemuqxSj8xn3GAT/ghTOEs/VlhKkzCk2PhcEq/uo1Z9tNOKUHPFSYL70zmCDbjlrt0Bbt5i7nAlvQ5HacyBWFCcOZZqPpBp1w/ThTZPvAgFztF0w8Wfg3rTeEn+8ZdVcu4X0Agwqoap8RkJ8fdr8uL2IbJ3poPc75ru+WlutomyZI5yX+kZBcrgcdnifIXAtjVrH/Aj/eHtqRkho34IjfhMovqoQvkgCefpez055MD0I7DdOBWq0SChCj75odWihpwtfyfNVFmlsVUsNTUfskek9/ymJ8yKFhsag7h5Jiz7a+Dh/AyiV/IXngDvITzgW8xaZFtcnp+zSvw/Xvvdiy4iRiCqGJ1RwTQPydezAqOrl69zsAQTE/FL+uZAufmfHiOm5geQcl54/wJzq8xLMGz76NJtLj1HZW3K4790rWiYE7Yp10xfQzwhmbAEvCWFdPTGngUnnPtXnVjhZ3IJ8hdC3v5UTUUMlJCHlO46fEGwcvhGaaYgq64tokKerRL0r+Bc92G23bJ7w2+pNzXtK0qZSLfgnuNP3i14TudiP9DjZpR4fk42JHkh6gG+8/4hPm1uBaVLsLmJ07SzSJ+Bw+0Ht47Pt+HHPtL+Ef45icv9dIJyxbgVNEH4ZUENxa+PdsqOmtSp8m1HV6GVgbJEC1EEe2z2nbyLmST4MWwAseu+5NM8nkx0ewyeUUNLlGJX8PntJLfcIcs5p6w1HE7M9Y06Z0+6BiTG0vBpksaxSpoxR2LW4CXLQ8roqwVM0D8Izzf2rgHt7cUUz+FEW+EqRjQqS/kEC8K30eAmWaRsMDPW9btqUoXd7EW4XtBq5VOcQWPz0YxAXi1Uwq/fgxvIl/YYKrdCF/Pt9ksE9Zzu78h2c/X0FZyE4KfEMQfU9+kSuFvd5gxBzWol5oAP3tDmj5eKfdD8wS2FseVTX7eCOLIIjcC29gN8wQW2iD83x5mhHmQUp45Xh/2RXLkwGtmYJJ5MRGcoesNfoXEz4gZ1MnVZmnnoaxXrHSyRq/QHsHt6f5GvzzEnijxLW5z1zdyRQlUuIUqdupkLWtMLvdr8ZAMH3TiT01jtYG3MCMq2snWn2GT07+b5XAltPIOhZtdZfoHg8rJHUs2BJU8AAL4eyZtrvvTlNQDjtKJ2TocK1Ou4PvVjX/GH6SgCN9c+ddgO297OUcXAI8vM71ngzqqEL5HXBBfJ27+8n6OIfWL6918ibLKMi3RC8rXp0h5I278L7sv+bAjhvUa3pSV+tq86RF+7zU3ZUrBCbAL9XUKpL7C5HAMeafoJqnwNa7P8I8L/wNzoEaWdm11UgAAAABJRU5ErkJggg==",
+       "w": 31,
+       "h": 31
+      }
+     },
+     "popup": {
+      "title": "Core wetland habitats",
+      "fields": [
+       {
+        "name": "RasterVal",
+        "label": "RasterVal"
+       },
+       {
+        "name": "Shape__Area",
+        "label": "Shape__Area"
+       },
+       {
+        "name": "Shape__Length",
+        "label": "Shape__Length"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Nature Recovery Network - Wetland opportunities overlay",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Gloucs_v2_wetland_opps_2024_dissolved/FeatureServer/0",
+     "style": {
+      "fill": "rgba(34,239,242,0.702)",
+      "stroke": "rgba(80,110,242,0.702)",
+      "width": 0.24
+     },
+     "popup": {
+      "title": "Nature Recovery Network Wetland Opportunity layer",
+      "html": "<p>Use this overlay to show potential areas for wetland restoration and management, in addition to the main Nature Recovery Network priorities for woodland, open habitats and woodland/open mosaic.<br><br>Example: an area with high priority opportunities for woodland, which is also within the wetland opportunity area, could be suited to restoration of a wet woodland habitat.</p>"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Key project areas",
+   "layers": [
+    {
+     "title": "B-Lines",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/B_lines_clipped_to_Glos_plus_3km_buffer_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(240,203,17,0.949)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEUfEwbjngARqnJiAAAAAXRSTlNzier44AAAAAlwSFlzAAALEwAACxMBAJqcGAAAAn5JREFUeJytmFmWwyAMBHWFuv9l52ViYhAtGZD7I4lZCm0omTHDBv0/cr13Q9OaaJptgLWBcZdbSZuWYKoAkzsJ7JXDnAMYxoLohcdN6w8AdmdOOODP6g9wGAqAVIvLKgB8xn4DvbEDp3vmBcBDRixOs0wu5wAnYeOeWAcgysYzhjK63eQNQFDa665TBTi5wmhp67NLegYnAIIgzuig6VIFPPWXQWEEOAUwTfUV1GDiS0dfLvYBFhosdwSiCvhIWjnpri7eBCA+626ZYAsA2ovL3lzkrs9PN40jALll4jEaPwX8a2yVP3UdxA29DrjkG5dmtCBGPwvZBjCtkJUTuGllADlIuvou4COxQMW3O+HDzTsaW4Am31LdRPRYBDC+D5Ec7mvUVqgCvtLVFQxeh+Q/+dgECCtHurznkzgE4F9Jd0aJ4BBA5o1yza+gCngOotqYHssRAPVwh2z8FruPCEpxE0C0VxmsHKMKSPTQet4DMJj6+8MmaCHCIUoAlr0Z29tmOC0GrNRxvzhsNFQBSnp6YeMeAG94S44zP/w2pgr4KndKV18Q3ENA0233Xaerd+8UwP2erZRVPPCPARZ0taSf5SngACA0Mf01exLbAKZmFi+XME4BZAaNCy5PXGypAkz44h/CrEXB2AWYn11LdtIN2AZYn8bfrCrlOHWcAniwbDd+tg2wjOF6+mg/7wG0VnKZrlkG0FvY3xfN0XmkAgglMr2x21YBBFbObUcmmzrgUvSfLeGujgNVwCie+t1SFbMKIOdcke4jttwAWQPYXMnple2D2C2rAda1v8MptOin5kByoXVmzwHWBUQ3j+8nl0p9y08ByYUO4/5QjeuAP81zOLdj+KmpAAAAAElFTkSuQmCC",
+       "w": 64,
+       "h": 64
+      }
+     },
+     "popup": {
+      "title": "B-Lines",
+      "html": "<p>B-Lines project corridors for pollinator insects, led by Buglife. This layer is extracted from Buglife's national B-Lines network. Click below to visit the project website:</p><p><a href=\"https://www.buglife.org.uk/our-work/b-lines/\" target=\"_blank\" rel=\"noopener\">https://www.buglife.org.uk/our-work/b-lines/</a><br>&nbsp;&nbsp;<br>&nbsp;</p>"
+     }
+    },
+    {
+     "title": "Cotswold Water Park Nature Recovery Plan",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Cotswold_Water_Park_Nature_Recovery_Plan_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(73,242,237,0.749)",
+      "stroke": "rgba(31,205,240,0.922)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Cotswold Water Park Nature Recovery Plan: {area_name}",
+      "fields": [
+       {
+        "name": "led_by",
+        "label": "led_by"
+       },
+       {
+        "name": "project",
+        "label": "project"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Dixton Wood to Bredon Hill",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Dixton_Wood_to_Bredon_Hill_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(160,76,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Dixton Wood to Bredon Hill",
+      "fields": [
+       {
+        "name": "led_by",
+        "label": "led_by"
+       },
+       {
+        "name": "project",
+        "label": "project"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Eelscapes",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Eelscapes_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(109,109,133,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEWfS8yfTMyfS82gS82iRtGgS82gS82fS8ygS82hTM2gTM2gS82gS82ZRMyhSs2gTM3ZiGhFAAAAD3RSTlPp9Ov1ApM/y05ywtilDykkZCaTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAlklEQVR4nGP4TwAwDAcFHwkp2AdR8IH/P3aa/QohE3gIO1KekAK3YnsI6zN2msH1I9QMHDTDekJWEHTk/1EFQyUcfkIUfNL/j51WSCFgwocIKjiyFZpHcCpwY8LlQAjNMJ9iN4wqGDLh8Aui4CPOgiyEAV8R+P+zeQrFpf1/hgOEFPgW4KoKIDTDa0ImECztCTpyKCgAACNczoPYu0VoAAAAAElFTkSuQmCC",
+       "w": 32,
+       "h": 32
+      }
+     },
+     "popup": {
+      "title": "Eelscapes",
+      "html": "<p>Farmland in the Eelscapes Project</p>"
+     }
+    },
+    {
+     "title": "GRASwolds",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/GRASwolds_coverage_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(111,247,57,0.839)",
+      "stroke": "rgba(77,117,12,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "GRASwolds land parcels",
+      "html": "<p>A landscape recovery project for the Cotswolds National Landscape, managed by Gloucestershire Wildlife Trust.</p>"
+     }
+    },
+    {
+     "title": "Lower Woods to Westonbirt Nature Recovery Zone",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Lower_Woods_to_Westonbirt_Nature_Recovery_Zone_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(109,187,67,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     },
+     "popup": {
+      "title": "Lower Woods to Westonbirt Connection",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Severn Treescapes",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Severn_Treescapes_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(50,94,6,0.82)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAABlBMVEU+aQiiyCOxOUf7AAAAAnRSTlPnhxRwvpAAAAAJcEhZcwAACxMAAAsTAQCanBgAAAJgSURBVHic3ZlRssIwCEXPFtj/Zt/oaBsukNbC1+PHlpBTSMi1jhjm7H3L53NxhZjjmi7Avg4/SyLfD3rdKpgRgKUziyFh0wbgfMXqsamMLsD8YkgBa6g+4IygC9jaVQB9ALpjsSptseWeAUCyJnXvOJTE0gXse700BgBUTbEwXBs5HaANIBYjunFRAl2AlfcfjirfwWcOwK2jmRXGEEAmX3foyqINIMnxpEu/JQXQBliZcDqj8NEFvCzNMti57UwCkAjxbbuMAQBLah+fl5LIWPSFNoA8s1rgxE8bYK6AbDBd42nAx1S4csZyjJgBxNzTzqnLpAcgLSBkWhptgOXnJBHwNfbFrVbwCeBrKqkykN7SBuCdrqRE/GIr0wXY1l8HyyLSBSRZ+g5Lz7lc2mMAOpvtzMrDQwDu9kZpEkEbYFXgMZJNFBGYABBidIXX3znHh/sWfAygmpskHAtjALCxcrTYhccAXKrHK/heQmQizwFUaYZpXn+OS7qAO328PkSEhjlAZvmoUxUGAGjibms1VMEMAH6sRc46Y4CvnXmf3b2DMwAgXm4e5fbQSxpPAVao2kbPFgwzgMQCMxxfmwYQxKzmFwtqzwCUMalo6esxfYBposme+mLdMCMA09H92XZRDAFMxE0PtPi03XsAzoAz7MqzFk8XYKWuyUUQeuYAud3Zy+3bwW0Aa4breck5so8MAEpLgqKQ0gZQZJmelCSMNsDWgBiWlJh0kw0A7mpNKrRdAAlBot3fGKEP6AIsdvJ2jdZFXF4weoD7dkMAfwaQROwPtCwiXYD5rSgi//M/3395lOda21di6AAAAABJRU5ErkJggg==",
+       "w": 64,
+       "h": 64
+      }
+     },
+     "popup": {
+      "title": "Severn Treescapes",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Severn Vale Catchment Partnership flagship programmes",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Severn_Vale_Catchment_Partnership_flagship_programmes_v3_2/FeatureServer/0",
+     "style": {
+      "fill": "rgba(76,129,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Severn Vale Catchment Partnership flagship programmes",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Sherborne Estate",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Sherborne_Estate_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(170,76,205,0.749)",
+      "stroke": "rgba(0,0,0,1)",
+      "width": 1
+     },
+     "popup": {
+      "title": "Sherborne Estate",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Stroud Landscape Project",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Stroud_Landscape_Project_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(35,82,11,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 63.333,
+       "h": 63.333
+      }
+     },
+     "popup": {
+      "title": "Stroud Landscape Project",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Western Forest",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Western_Forest_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(59,145,13,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeBAMAAADJHrORAAAAKlBMVEVMaXE2kQk8kQw7kA03jw86kA0/lAo7kQ06kAw7kgw7kA46kg02kRI7kQ2wZhTVAAAADXRSTlMAHBXXILsY27fa2HEOGpveWgAAAAlwSFlzAAALEwAACxMBAJqcGAAAAFNJREFUeJxjmMYAAoyNYIrJlkEBzBB1AFPKt8AUA2MIVLqMAUX6esJgl2aAeQzqTwYBiPRNiLQERBFMN9QwuG6oYYNYmsF2EUowMFyGROAJiD+5AUmfKV2b3VnGAAAAAElFTkSuQmCC",
+       "w": 15.085,
+       "h": 15.085
+      }
+     },
+     "popup": {
+      "title": "Western Forest",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       }
+      ]
+     }
+    },
+    {
+     "title": "Windrush Catchment Floodplain Meadows",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/Windrush_Catchment_Floodplain_Meadows_v3/FeatureServer/0",
+     "style": {
+      "fill": "rgba(0,0,0,0)",
+      "stroke": "rgba(59,145,13,1)",
+      "width": 0.533,
+      "pattern": {
+       "src": "data:image/png;base64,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",
+       "w": 128,
+       "h": 128
+      }
+     },
+     "popup": {
+      "title": "Windrush Catchment Floodplain Meadows",
+      "fields": [
+       {
+        "name": "area_name",
+        "label": "area_name"
+       },
+       {
+        "name": "led_by",
+        "label": "led_by"
+       },
+       {
+        "name": "project",
+        "label": "project"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Landscapes",
+   "layers": [
+    {
+     "title": "National Character Areas",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/National_Character_Areas___Glos_only_Dec_2025/FeatureServer/0",
+     "styleField": "NCA_Name",
+     "classes": {
+      "Bristol, Avon Valleys and Ridges": {
+       "label": "Bristol, Avon Valleys and Ridges",
+       "style": {
+        "fill": "rgba(237,81,81,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Cotswolds": {
+       "label": "Cotswolds",
+       "style": {
+        "fill": "rgba(20,158,206,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Dunsmore and Feldon": {
+       "label": "Dunsmore and Feldon",
+       "style": {
+        "fill": "rgba(167,198,54,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Forest of Dean and Lower Wye": {
+       "label": "Forest of Dean and Lower Wye",
+       "style": {
+        "fill": "rgba(158,85,156,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Herefordshire Lowlands": {
+       "label": "Herefordshire Lowlands",
+       "style": {
+        "fill": "rgba(252,146,31,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Malvern Hills": {
+       "label": "Malvern Hills",
+       "style": {
+        "fill": "rgba(255,222,62,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Severn and Avon Vales": {
+       "label": "Severn and Avon Vales",
+       "style": {
+        "fill": "rgba(247,137,216,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "South Herefordshire and Over Severn": {
+       "label": "South Herefordshire and Over Severn",
+       "style": {
+        "fill": "rgba(183,129,74,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      },
+      "Upper Thames Clay Vales": {
+       "label": "Upper Thames Clay Vales",
+       "style": {
+        "fill": "rgba(60,175,153,0.251)",
+        "stroke": "rgba(153,153,153,0.251)",
+        "width": 2.669
+       }
+      }
+     },
+     "popup": {
+      "title": "National Character Areas",
+      "fields": [
+       {
+        "name": "NCA_Name",
+        "label": "NCA_Name"
+       },
+       {
+        "name": "ALT",
+        "label": "ALT"
+       },
+       {
+        "name": "BLT",
+        "label": "BLT"
+       },
+       {
+        "name": "Hotlink",
+        "label": "Hotlink"
+       }
+      ]
+     }
+    },
+    {
+     "title": "National Landscape Areas",
+     "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/National_Landscape_Areas___Glos_only_Nov_2025/FeatureServer/0",
+     "style": {
+      "fill": "rgba(245,39,235,0.102)",
+      "stroke": "rgba(245,39,235,0.8)",
+      "width": 2
+     },
+     "popup": {
+      "title": "National Landscape Areas in Gloucestershire",
+      "fields": [
+       {
+        "name": "Label",
+        "label": "Name"
+       },
+       {
+        "name": "NAME",
+        "label": "Description"
+       },
+       {
+        "name": "datasource",
+        "label": "datasource"
+       },
+       {
+        "name": "datainfo",
+        "label": "datainfo"
+       },
+       {
+        "name": "Glos_area_ha",
+        "label": "Area in Gloucestershire (ha)"
+       },
+       {
+        "name": "HOTLINK",
+        "label": "Website"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "grid": {
+  "title": "Tick to see a list of Potential Measures for Nature Recovery when you click on the map",
+  "url": "https://services9.arcgis.com/9LeRxxZA5lfsnhWW/arcgis/rest/services/LNRSv3_200m_Potential_Measures_grid_v1/FeatureServer/0",
+  "sections": [
+   {
+    "title": "Main Potential Measures",
+    "color": "#004a9a",
+    "measures": [
+     {
+      "code": "001",
+      "title": "Manage lowland calcareous grassland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20001%20Manage%20lowland%20calcareous%20grassland.pdf",
+      "field": "GLNRS001"
+     },
+     {
+      "code": "002",
+      "title": "Restore and create lowland calcareous grassland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20002%20Restore%20and%20create%20lowland%20calcareous%20grassland.pdf",
+      "field": "GLNRS002"
+     },
+     {
+      "code": "003",
+      "title": "Manage neutral grassland and lowland meadows",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20003%20Manage%20neutral%20grassland%20and%20lowland%20meadows.pdf",
+      "field": "GLNRS003"
+     },
+     {
+      "code": "004",
+      "title": "Restore and create neutral grassland and lowland meadows",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20004%20Restore%20and%20create%20neutral%20grassland%20and%20lowland%20meadows.pdf",
+      "field": "GLNRS004"
+     },
+     {
+      "code": "005",
+      "title": "Manage floodplain meadows",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20005%20Manage%20floodplain%20meadows.pdf",
+      "field": "GLNRS005"
+     },
+     {
+      "code": "006",
+      "title": "Restore and create floodplain meadows",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20006%20Restore%20and%20create%20floodplain%20meadows.pdf",
+      "field": "GLNRS006"
+     },
+     {
+      "code": "007",
+      "title": "Manage acid grassland and wet and dry heath",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20007%20Manage%20acid%20grassland%20and%20wet%20and%20dry%20heath.pdf",
+      "field": "GLNRS007"
+     },
+     {
+      "code": "008",
+      "title": "Restore and create acid grassland and wet and dry heath",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20008%20Restore%20and%20create%20acid%20grassland%20and%20wet%20and%20dry%20heath.pdf",
+      "field": "GLNRS008"
+     },
+     {
+      "code": "009",
+      "title": "Manage ancient semi-natural woodland, semi-natural woodland and other broadleaved woodland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20009%20Manage%20ancient%20semi-natural%20woodland%20semi-natural%20woodland%20and%20broadleaved%20woodland.pdf",
+      "field": "GLNRS009"
+     },
+     {
+      "code": "010",
+      "title": "Expand and buffer ancient semi-natural woodland, semi-natural woodland and other broad-leaved woodland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20010%20Expand%20and%20buffer%20ancient%20semi-natural%20woodland%20semi-natural%20woodland%20and%20broadleaved%20woodland.pdf",
+      "field": "GLNRS010"
+     },
+     {
+      "code": "012",
+      "title": "Restore Plantations on Ancient Woodland Sites",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20012%20Restore%20Plantations%20on%20Ancient%20Woodland%20Sites.pdf",
+      "field": "GLNRS012"
+     },
+     {
+      "code": "013",
+      "title": "Manage and expand wet woodland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20013%20Manage%20and%20expand%20wet%20woodland.pdf",
+      "field": "GLNRS013"
+     },
+     {
+      "code": "014",
+      "title": "Create mixed mosaic habitats including scrub and orchard",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20014%20Create%20and%20manage%20mixed%20mosaic%20habitats%20including%20scrub%20and%20orchard.pdf",
+      "field": "GLNRS014"
+     },
+     {
+      "code": "015",
+      "title": "Manage wood pasture and parkland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20015%20Manage%20wood%20pasture%20and%20parkland.pdf",
+      "field": "GLNRS015"
+     },
+     {
+      "code": "016",
+      "title": "Restore and create wood pasture and parkland",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20016%20Restore%20and%20create%20wood%20pasture%20and%20parkland.pdf",
+      "field": "GLNRS016"
+     },
+     {
+      "code": "017",
+      "title": "Traditional orchard management, restoration and creation",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20017%20Traditional%20orchard%20management%2C%20restoration%20and%20creation.pdf",
+      "field": "GLNRS017"
+     },
+     {
+      "code": "018",
+      "title": "Manage improve and create ponds for wildlife",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20018%20Manage%20improve%20and%20create%20ponds%20for%20wildlife.pdf",
+      "field": "GLNRS018"
+     },
+     {
+      "code": "019",
+      "title": "Manage lakes for biodiversity",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20019%20Manage%20lakes%20for%20biodiversity.pdf",
+      "field": "GLNRS019"
+     },
+     {
+      "code": "020",
+      "title": "River re-naturalisation",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20020%20River%20renaturalisation.pdf",
+      "field": "GLNRS020"
+     },
+     {
+      "code": "021",
+      "title": "Remove in-stream barriers",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20021%20Remove%20in-stream%20barriers.pdf",
+      "field": "GLNRS021"
+     },
+     {
+      "code": "023",
+      "title": "Safeguard tufa and headwater springs",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20023%20Safeguard%20tufa%20and%20headwater%20springs.pdf",
+      "field": "GLNRS023"
+     },
+     {
+      "code": "025",
+      "title": "Manage wetland and floodplain wetland mosaic",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20025%20Manage%20wetland%20and%20floodplain%20wetland%20mosaic.pdf",
+      "field": "GLNRS025"
+     },
+     {
+      "code": "026",
+      "title": "Restore and create wetland and floodplain wetland mosaic",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20026%20Restore%20and%20create%20wetland%20and%20floodplain%20wetland%20mosaic.pdf",
+      "field": "GLNRS026"
+     },
+     {
+      "code": "027",
+      "title": "Manage and restore fens, mires and lowland peatland sites",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20027%20Manage%20and%20restore%20fens%2C%20mires%20and%20lowland%20peatland%20sites.pdf",
+      "field": "GLNRS027"
+     },
+     {
+      "code": "028",
+      "title": "Protect and manage saltmarsh and mudflats",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20028%20Protect%20and%20manage%20saltmarsh%20and%20mudflats.pdf",
+      "field": "GLNRS028"
+     },
+     {
+      "code": "029",
+      "title": "Restore and create saltmarsh",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20029%20Restore%20and%20create%20saltmarsh%20.pdf",
+      "field": "GLNRS029"
+     },
+     {
+      "code": "072",
+      "title": "Increase resilience of wood warbler population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20072%20Increase%20resilience%20of%20wood%20warbler%20population.pdf",
+      "field": "GLNRS072"
+     },
+     {
+      "code": "081",
+      "title": "Beaver reintroduction and habitat creation",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20081%20Beaver%20reintroduction%20and%20habitat%20creation.pdf",
+      "field": "GLNRS081"
+     },
+     {
+      "code": "084",
+      "title": "Strengthen White-clawed Crayfish population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20084%20Strengthen%20white%20clawed%20crayfish%20population.pdf",
+      "field": "GLNRS084"
+     },
+     {
+      "code": "085",
+      "title": "Strengthen Scarce Blue-tailed Damselfly population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20085%20Strengthen%20scarce%20blue-tailed%20damselfly%20population.pdf",
+      "field": "GLNRS085"
+     },
+     {
+      "code": "087",
+      "title": "Strengthen Rugged Oil Beetle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20087%20Strengthen%20rugged%20oil%20beetle%20population.pdf",
+      "field": "GLNRS087"
+     },
+     {
+      "code": "088",
+      "title": "Strengthen Hairy Click Beetle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20088%20Strengthen%20hairy%20click%20beetle%20population.pdf",
+      "field": "GLNRS088"
+     },
+     {
+      "code": "089",
+      "title": "Strengthen Large Blue population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20089%20Strengthen%20large%20blue%20population.pdf",
+      "field": "GLNRS089"
+     },
+     {
+      "code": "090",
+      "title": "Strengthen Duke of Burgundy population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20090%20Strengthen%20Duke%20of%20Burgundy%20population.pdf",
+      "field": "GLNRS090"
+     },
+     {
+      "code": "091",
+      "title": "Strengthen Wood White population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20091%20Strengthen%20wood%20white%20population.pdf",
+      "field": "GLNRS091"
+     },
+     {
+      "code": "092",
+      "title": "Strengthen Lead Belle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20092%20Strengthen%20lead%20belle%20population.pdf",
+      "field": "GLNRS092"
+     },
+     {
+      "code": "093",
+      "title": "Strengthen Phyllonorycter sagitella population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20093%20Strengthen%20Phyllonorycter%20sagitella%20population.pdf",
+      "field": "GLNRS093"
+     },
+     {
+      "code": "094",
+      "title": "Maintain Chalk Carpet population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20094%20Maintain%20chalk%20carpet%20population.pdf",
+      "field": "GLNRS094"
+     },
+     {
+      "code": "095",
+      "title": "Strengthen Lauria sempronii snail population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20095%20Strengthen%20Lauria%20sempronii%20snail%20population.pdf",
+      "field": "GLNRS095"
+     },
+     {
+      "code": "096",
+      "title": "Strengthen Juniper population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20096%20Strengthen%20juniper%20population.pdf",
+      "field": "GLNRS096"
+     },
+     {
+      "code": "103",
+      "title": "Pearl-bordered Fritillary and Small Pearl-bordered Fritillary",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20103%20Pearl-bordered%20fritillary%20and%20small%20pearl-bordered%20fritillary.pdf",
+      "field": "GLNRS103"
+     },
+     {
+      "code": "109",
+      "title": "Fly orchid and White helleborine",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20109%20Fly%20orchid%20and%20white%20helleborine.pdf",
+      "field": "GLNRS109"
+     },
+     {
+      "code": "110",
+      "title": "Wye Valley bryophytes and distinctive species",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20110%20Wye%20Valley%20bryophytes%20and%20distinctive%20species.pdf",
+      "field": "GLNRS110"
+     },
+     {
+      "code": "111",
+      "title": "Moths dependent on Small- and Large-leaved Lime",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20111%20Moths%20dependent%20on%20Small-%20and%20Large-leaved%20Lime.pdf",
+      "field": "GLNRS111"
+     }
+    ]
+   },
+   {
+    "title": "New development Potential Measures",
+    "color": "#86538F",
+    "measures": [
+     {
+      "code": "059",
+      "title": "New developments and green and blue infrastructure",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20059%20New%20developments%20and%20green%20and%20blue%20infrastructure.pdf",
+      "note": "Note: this Potential Measure applies throughout the county wherever suitable opportunities arise."
+     }
+    ]
+   },
+   {
+    "title": "Other Potential Measures",
+    "color": "#098258",
+    "measures": [
+     {
+      "code": "011",
+      "title": "Establish new woodland and tree cover",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20011%20Establish%20new%20woodland%20and%20tree%20cover.pdf",
+      "field": "GLNRS011"
+     },
+     {
+      "code": "022",
+      "title": "Improve ecological condition of rivers",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20022%20Improve%20ecological%20condition%20of%20rivers.pdf",
+      "field": "GLNRS022"
+     },
+     {
+      "code": "024",
+      "title": "Natural Flood Management",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20024%20Natural%20Flood%20Management.pdf",
+      "field": "GLNRS024"
+     },
+     {
+      "code": "045",
+      "title": "Field margins, hedgerows, buffer strips, ponds, trees and sustainable farming and forestry",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20045%20Field%20margins%2C%20hedgerows%2C%20buffer%20strips%2C%20ponds%2C%20trees%20and%20sustainable%20farming%20and%20forestry.pdf",
+      "field": "GLNRS045"
+     },
+     {
+      "code": "057",
+      "title": "Urban greenspaces, blue spaces and wildlife corridors",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20057%20Urban%20green%20spaces%20blue%20spaces%20and%20wildlife%20corridors.pdf",
+      "field": "GLNRS057"
+     },
+     {
+      "code": "058",
+      "title": "Biodiversity in settlements and gardens",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20058%20Biodiversity%20in%20settlements%20and%20gardens.pdf",
+      "field": "GLNRS058"
+     },
+     {
+      "code": "060",
+      "title": "Green bridges and wildlife crossings",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20060%20Green%20bridges%20and%20wildlife%20crossings.pdf",
+      "field": "GLNRS60"
+     },
+     {
+      "code": "071",
+      "title": "Strengthen breeding curlew population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20071%20Strengthen%20breeding%20curlew%20population.pdf",
+      "field": "GLNRS071"
+     },
+     {
+      "code": "076",
+      "title": "Greater horseshoe bat flightlines",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20076%20Greater%20horseshoe%20bat%20flightlines.pdf",
+      "field": "GLNRS076"
+     },
+     {
+      "code": "077",
+      "title": "Strengthen lesser horseshoe bat population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20077%20Strengthen%20lesser%20horseshoe%20bat%20population.pdf",
+      "field": "GLNRS077"
+     },
+     {
+      "code": "078",
+      "title": "Strengthen Western Barbastelle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20078%20Strengthen%20Western%20barbastelle%20population.pdf",
+      "field": "GLNRS078"
+     },
+     {
+      "code": "080",
+      "title": "Strengthen Soprano Pipistrelle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20080%20Strengthen%20soprano%20pipistrelle%20population.pdf",
+      "field": "GLNRS080"
+     },
+     {
+      "code": "082",
+      "title": "Strengthen Adder population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20082%20Strengthen%20adder%20population.pdf",
+      "field": "GLNRS082"
+     },
+     {
+      "code": "083",
+      "title": "Strengthen Great Crested Newt population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20083%20Strengthen%20great%20crested%20newt%20population.pdf",
+      "field": "GLNRS083"
+     },
+     {
+      "code": "086",
+      "title": "Strengthen Violet Click Beetle population",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20086%20Strengthen%20violet%20click%20beetle%20population.pdf",
+      "field": "GLNRS086"
+     },
+     {
+      "code": "106",
+      "title": "Rare arable plants and soil fauna, flora and fungi",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20106%20Rare%20arable%20plants%20and%20soil%20fauna%2C%20flora%20and%20fungi.pdf",
+      "field": "GLNRS106"
+     },
+     {
+      "code": "108",
+      "title": "Veteran Ash pollards",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20108%20Veteran%20ash%20pollards.pdf",
+      "field": "GLNRS108"
+     },
+     {
+      "code": "112",
+      "title": "Strengthen Severn Estuary and floodplain waterbird populations",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20112%20Strengthen%20Severn%20Estuary%20and%20Floodplain%20waterbird%20populations.pdf",
+      "field": "GLNRS112"
+     },
+     {
+      "code": "113",
+      "title": "Strengthen River Severn fish populations",
+      "url": "https://gcerdata.com/lnrs-downloads/v3/GLNRS%20113%20Strengthen%20River%20Severn%20fish%20populations.pdf",
+      "field": "GLNRS113"
+     }
+    ]
+   }
+  ]
+ }
+}

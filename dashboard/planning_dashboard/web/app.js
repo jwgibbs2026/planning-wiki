@@ -94,11 +94,15 @@ function esc(s) {
   );
 }
 
+function isWebUrl(u) {
+  return /^https?:\/\//i.test(u || "");
+}
+
 function popupHtml(p) {
   const links = [];
-  if (p.official_url)
+  if (isWebUrl(p.official_url))
     links.push(`<a href="${esc(p.official_url)}" target="_blank" rel="noopener">Official council page &rarr;</a>`);
-  if (p.planit_url)
+  if (isWebUrl(p.planit_url))
     links.push(`<a href="${esc(p.planit_url)}" target="_blank" rel="noopener">PlanIt</a>`);
   return `<div class="popup">
     <h3>${esc(p.ref || "Application")}</h3>
@@ -113,68 +117,88 @@ function popupHtml(p) {
   </div>`;
 }
 
-// All applications are loaded once from a static file, then filtered in the
-// browser — so the map needs no running server and hosts anywhere static.
-const DATA_URL = "applications.geojson";
-let ALL_FEATURES = null;
+// All applications are loaded once from a file, then filtered in the browser.
+// A GitHub Actions job (.github/workflows/update-map-data.yml) refreshes the
+// file daily on the `map-data` branch. The copy shipped with the site is only a
+// fallback for when that one can't be loaded.
+const DATA_URL =
+  "https://raw.githubusercontent.com/jwgibbs2026/planning-wiki/map-data/applications.geojson";
+const FALLBACK_DATA_URL = "applications.geojson";
+const STALE_AFTER_DAYS = 3;
 
-async function ensureData() {
-  if (ALL_FEATURES) return ALL_FEATURES;
-  const resp = await fetch(DATA_URL);
+let dataPromise = null; // resolves to { features, note }
+
+function isoDaysAgo(days) {
+  const d = new Date();
+  d.setDate(d.getDate() - days);
+  return d.toISOString().slice(0, 10);
+}
+
+async function fetchJson(url) {
+  const resp = await fetch(url);
   if (!resp.ok) throw new Error("HTTP " + resp.status);
-  const data = await resp.json();
-  ALL_FEATURES = data.features || [];
-  // Populate the status dropdown from the full dataset, once.
-  const statuses = new Set();
-  for (const f of ALL_FEATURES) if (f.properties && f.properties.status) statuses.add(f.properties.status);
-  populateStatusFilter(statuses);
-  return ALL_FEATURES;
+  return resp.json();
 }
 
-function withinDays(receivedDate, days) {
-  if (!receivedDate) return false;
-  const cutoff = new Date();
-  cutoff.setDate(cutoff.getDate() - days);
-  // received_date is an ISO 'YYYY-MM-DD' string; lexical compare is safe.
-  return receivedDate >= cutoff.toISOString().slice(0, 10);
+async function fetchData() {
+  let data;
+  try {
+    data = await fetchJson(DATA_URL);
+  } catch (e) {
+    console.warn("Daily data could not be loaded, using the bundled copy:", e);
+    data = await fetchJson(FALLBACK_DATA_URL);
+  }
+  return { features: data.features, note: freshnessNote(data) };
 }
 
-async function load() {
+function loadData() {
+  if (!dataPromise) {
+    dataPromise = fetchData().catch((e) => {
+      dataPromise = null; // allow a retry
+      throw e;
+    });
+  }
+  return dataPromise;
+}
+
+function freshnessNote(data) {
+  const updated =
+    data.fetched_at ||
+    data.features.reduce((max, f) => {
+      const received = f.properties.received_date || "";
+      return received > max ? received : max;
+    }, "");
+  const when = new Date(updated).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+  return updated.slice(0, 10) < isoDaysAgo(STALE_AFTER_DAYS)
+    ? `Data was last updated on ${when}, so newer applications are missing.`
+    : `Updated ${when}.`;
+}
+
+function render({ features, note }) {
   const authority = document.getElementById("filter-authority").value;
   const status = document.getElementById("filter-status").value;
-  const days = document.getElementById("filter-days").value;
+  const days = parseInt(document.getElementById("filter-days").value, 10);
+  const cutoff = days ? isoDaysAgo(days) : null;
 
-  const countEl = document.getElementById("count");
-  countEl.textContent = "Loading…";
-
-  let features;
-  try {
-    features = await ensureData();
-  } catch (e) {
-    countEl.textContent = "Error loading applications: " + e.message;
-    return;
-  }
-
-  if (authority) features = features.filter((f) => f.properties.authority === authority);
-  if (status) features = features.filter((f) => f.properties.status === status);
-  if (days) features = features.filter((f) => withinDays(f.properties.received_date, parseInt(days, 10)));
-
-  clusterLayer.clearLayers();
-  let plotted = 0;
-
+  const markers = [];
   for (const f of features) {
     const p = f.properties;
-    const geom = f.geometry;
-    if (!geom) continue;
+    if (!f.geometry) continue;
+    if (authority && p.authority !== authority) continue;
+    if (status && p.status !== status) continue;
+    // received_date is an ISO 'YYYY-MM-DD' string; lexical compare is safe.
+    if (cutoff && !(p.received_date >= cutoff)) continue;
 
-    // Plot every application as a dot (use the point, or a polygon's first vertex).
+    // Plot every application as a dot (use the point, or a polygon's centre).
     let lat, lng;
-    if (geom.type === "Point") {
-      [lng, lat] = geom.coordinates;
+    if (f.geometry.type === "Point") {
+      [lng, lat] = f.geometry.coordinates;
     } else {
-      const c = L.geoJSON(geom).getBounds().getCenter();
-      lat = c.lat;
-      lng = c.lng;
+      ({ lat, lng } = L.geoJSON(f.geometry).getBounds().getCenter());
     }
     const marker = L.circleMarker([lat, lng], {
       radius: 6,
@@ -183,25 +207,35 @@ async function load() {
       fillColor: DOT_COLOR,
       fillOpacity: 0.9,
     });
-    marker.bindPopup(popupHtml(p));
-    clusterLayer.addLayer(marker);
-    plotted++;
+    marker.bindPopup(() => popupHtml(p));
+    markers.push(marker);
   }
+  clusterLayer.clearLayers();
+  clusterLayer.addLayers(markers);
 
-  countEl.textContent = `${plotted} application${plotted === 1 ? "" : "s"} shown`;
+  const n = markers.length;
+  document.getElementById("count").textContent =
+    `${n} application${n === 1 ? "" : "s"} shown. ${note}`;
 }
 
-let statusFilterPopulated = false;
-function populateStatusFilter(statuses) {
-  if (statusFilterPopulated) return;
+async function load() {
+  const countEl = document.getElementById("count");
+  countEl.textContent = "Loading…";
+  try {
+    const data = await loadData();
+    populateStatusFilter(data.features);
+    render(data);
+  } catch (e) {
+    console.warn("Applications could not be loaded:", e);
+    countEl.textContent = "Applications could not be loaded. Please try again later.";
+  }
+}
+
+function populateStatusFilter(features) {
   const sel = document.getElementById("filter-status");
-  [...statuses].sort().forEach((s) => {
-    const opt = document.createElement("option");
-    opt.value = s;
-    opt.textContent = s;
-    sel.appendChild(opt);
-  });
-  statusFilterPopulated = true;
+  if (sel.options.length > 1) return; // already filled
+  const statuses = new Set(features.map((f) => f.properties.status).filter(Boolean));
+  for (const s of [...statuses].sort()) sel.add(new Option(s, s));
 }
 
 async function loadAuthorities() {
