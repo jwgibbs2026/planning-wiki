@@ -87,7 +87,7 @@ plugins:
   - source: github:quartz-community/content-index
     enabled: true
     options:
-      enableSiteMap: true
+      enableSiteMap: false
       enableRSS: false
   - source: github:quartz-community/favicon
     enabled: true

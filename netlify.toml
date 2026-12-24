@@ -13,3 +13,11 @@
 [build.environment]
   # Quartz requires Node 22+.
   NODE_VERSION = "22"
+
+# Keep the site unlisted: ask search engines not to show any page or file.
+# Don't also block crawlers in robots.txt - they must be able to fetch a page to
+# see this. Anyone with the link can still open the site.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
