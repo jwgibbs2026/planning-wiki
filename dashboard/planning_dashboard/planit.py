@@ -64,7 +64,8 @@ class PlanItClient:
                 )
                 time.sleep(wait)
                 continue
-            resp.raise_for_status()
+            if resp.status_code >= 400:
+                raise PlanItError(f"{resp.status_code} from PlanIt: {resp.text[:200]}")
             return resp.json()
         raise PlanItError("unreachable")
 
@@ -77,14 +78,16 @@ class PlanItClient:
         received_start: str | None = None,
         include_sub_areas: bool = False,
         page_size: int = PAGE_SIZE,
+        fields: str | None = None,
     ) -> Iterator[dict]:
         """Yield raw PlanIt application records for an authority.
 
         Use ``recent`` (days) for a backfill, or ``changed_start`` (ISO date/
         datetime) for an incremental sync of only changed records.
         ``received_start`` (ISO date) skips applications received earlier. Set
-        ``include_sub_areas`` to include a county's districts. Results are
-        paginated transparently.
+        ``include_sub_areas`` to include a county's districts, and ``fields``
+        (comma separated) to limit what is returned: PlanIt rejects responses
+        over 1 MB. Results are paginated transparently.
         """
         params: dict[str, object] = {
             "auth": auth,
@@ -96,6 +99,8 @@ class PlanItClient:
             params["changed_start"] = changed_start
         elif recent is not None:
             params["recent"] = recent
+        if fields:
+            params["select"] = fields
         if received_start:
             params["start_date"] = received_start
 

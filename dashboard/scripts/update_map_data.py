@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from planning_dashboard import config  # noqa: E402
 from planning_dashboard.planit import (  # noqa: E402
     PlanItClient,
+    PlanItError,
     normalize_record,
     utc_now_iso,
 )
@@ -31,8 +32,13 @@ from planning_dashboard.planit import (  # noqa: E402
 log = logging.getLogger("update_map_data")
 
 COUNTY = "Gloucestershire"  # PlanIt's county area; its districts are included
-PAGE_SIZE = 1000
-PAGE_DELAY = 30.0  # seconds between pages; PlanIt rate-limits heavy use
+# PlanIt rejects responses over 1 MB; these fields average about 0.7 KB a record.
+FIELDS = (
+    "uid,area_name,address,postcode,description,start_date,"
+    "decided_date,app_state,url,link,location_x,location_y"
+)
+PAGE_SIZE = 750
+PAGE_DELAY = 60.0  # seconds between pages; PlanIt rate-limits heavy use
 # PlanIt "changes" tens of thousands of old records in bulk. Only applications
 # received in the last year (the map's longest set period) are kept up to date.
 RECEIVED_WITHIN_DAYS = 366
@@ -111,6 +117,7 @@ def main(argv: list[str] | None = None) -> int:
             received_start=received,
             include_sub_areas=True,
             page_size=PAGE_SIZE,
+            fields=FIELDS,
         )
     )
     result = merge(previous, records, fetched_at)
@@ -124,4 +131,8 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except PlanItError as exc:
+        print(f"::error::{exc}")  # shown on the GitHub Actions run page
+        raise SystemExit(1) from exc

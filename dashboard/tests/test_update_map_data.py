@@ -55,10 +55,7 @@ def test_changed_since_uses_fetch_time_then_newest_application():
 class FakeResponse:
     def __init__(self, body, status=200, headers=None):
         self.body, self.status_code, self.headers = body, status, headers or {}
-
-    def raise_for_status(self):
-        if self.status_code >= 400:
-            raise RuntimeError(self.status_code)
+        self.text = json.dumps(body)
 
     def json(self):
         return self.body
@@ -97,6 +94,13 @@ def test_client_waits_as_long_as_planit_asks(monkeypatch):
     )
     assert list(PlanItClient(session=session).fetch_applications("Stroud")) == []
     assert waits == [121]
+
+
+def test_client_reports_planits_reason():
+    session = FakeSession(FakeResponse({"error": "too large"}, 400))
+    with pytest.raises(PlanItError, match="400.*too large"):
+        list(PlanItClient(session=session).fetch_applications("Stroud", fields="uid"))
+    assert session.calls[0]["select"] == "uid"
 
 
 @pytest.mark.parametrize("error", [PlanItError("429"), RuntimeError("403")])
